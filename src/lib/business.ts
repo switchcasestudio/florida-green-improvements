@@ -118,7 +118,7 @@ export const CATEGORIES: {
     short: "Indoor",
     anchor: "indoor",
     blurb:
-      "Impact windows and doors, kitchens, bathrooms and whole-home improvement, room by room, under one contract.",
+      "Kitchens, bathrooms, whole-home improvement, and impact windows and doors, room by room, under one contract.",
   },
   {
     id: "outdoor",
@@ -133,64 +133,6 @@ export const CATEGORIES: {
 export const showcaseSrc = (s: Service) => s.showcase ?? `/showcase/${s.slug}.webp`;
 
 export const SERVICES: Service[] = [
-  {
-    slug: "windows-and-doors",
-    name: "Impact Windows & Doors",
-    /**
-     * This page absorbed the retired Hurricane Protection page on 2026-08-19.
-     * Nothing new was written for it: the storm, utility-bill and noise copy
-     * below is that page's own wording, moved rather than invented, so the
-     * term a Miami homeowner actually searches for still resolves to a real
-     * page instead of a redirect into a list.
-     *
-     * Three points, not four. The Detail grid is md:grid-cols-3 and a fourth
-     * would sit alone on a second row, so the inherited material folds into
-     * the intro and into point 03 instead of adding a card.
-     *
-     * 2026-08-25, at the client's request: the UV-protection card is gone and
-     * Lower monthly bills has the slot. The two were competing for the same
-     * reader anyway — one named a benefit he had not asked to be sold, the
-     * other names the one he had. Point 01 gave up its "the saving continues"
-     * tail in the same edit so the two cards are not both about the bill.
-     * The UV sentence is deleted outright, not parked: it was the client's own
-     * wording and he asked for it off the page.
-     *
-     * The hero is the retired Hurricane Protection photograph, restored on
-     * 2026-08-25 because the client judged it the better frame — it shows a
-     * wall of impact sliders on a South Florida elevation, where B99x2rnPTGk
-     * showed a dusk interior with the glass barely legible.
-     */
-    title: "Impact Windows & Doors, Hurricane Rated | South Florida",
-    description:
-      "Hurricane-rated impact windows and doors: energy efficiency, lower monthly bills and year-round security. Financing available. Licensed Miami-Dade contractor.",
-    summary: "Hurricane rated, energy efficient, quiet all year.",
-    intro:
-      "Impact windows and doors do several jobs at once in South Florida: they are engineered to withstand hurricane-force debris and pressure, they cut the solar heat gain that the air conditioning has to work against, and laminated impact glass measurably dampens street and aircraft noise. Living in Florida demands adequate protection for your home — and this is protection that works every day of the year, not only during the season.",
-    points: [
-      {
-        title: "Energy efficiency",
-        body: "Impact windows are engineered to minimize solar heat gain during summer and retain warmth inside your home during colder seasons. Reduced heat transfer means a room that holds its temperature instead of fighting the sun through the glass.",
-      },
-      {
-        title: "Lower monthly bills",
-        body: "Cooling runs almost year-round in South Florida, and the glass is where most of the heat gets in. Stopping it at the window rather than after it means the system cycles less to hold the same temperature — a saving that lands on the bill every month, not once at installation.",
-      },
-      {
-        title: "Storm-rated security",
-        body: "Impact glass not only withstands hurricanes but offers the highest level of protection to your home and its contents year-round when properly installed.",
-      },
-    ],
-    hero: "/atmosphere/hero-windows-and-doors.webp",
-    /**
-     * Indoor since 2026-08-19, at the client's request. It sits oddly beside
-     * kitchens and bathrooms on paper, but it is the right call for the
-     * reader: what a homeowner is buying is the room — the light, the quiet
-     * and the bill — and the window is the thing that changes it. The storm
-     * rating is on the page; it is no longer the shelf it is sold from.
-     */
-    category: "indoor",
-    legacyPath: "/windows-and-doors/",
-  },
   {
     slug: "kitchen",
     name: "Kitchen",
@@ -400,6 +342,71 @@ export const SERVICES: Service[] = [
     hero: "/atmosphere/hero-outdoor-living.webp",
     category: "outdoor",
   },
+  /**
+   * LAST ON PURPOSE (client, 2026-11-19): Impact Windows & Doors is the
+   * service the owner least wants to lead with, so it goes at the END of every
+   * list and sentence on the site — nav, home, footer, form select, schema,
+   * sitemap, FAQ and copy, in both languages. Array order drives all of the
+   * lists; keep this entry last.
+   */
+  {
+    slug: "windows-and-doors",
+    name: "Impact Windows & Doors",
+    /**
+     * This page absorbed the retired Hurricane Protection page on 2026-08-19.
+     * Nothing new was written for it: the storm, utility-bill and noise copy
+     * below is that page's own wording, moved rather than invented, so the
+     * term a Miami homeowner actually searches for still resolves to a real
+     * page instead of a redirect into a list.
+     *
+     * Three points, not four. The Detail grid is md:grid-cols-3 and a fourth
+     * would sit alone on a second row, so the inherited material folds into
+     * the intro and into point 03 instead of adding a card.
+     *
+     * 2026-08-25, at the client's request: the UV-protection card is gone and
+     * Lower monthly bills has the slot. The two were competing for the same
+     * reader anyway — one named a benefit he had not asked to be sold, the
+     * other names the one he had. Point 01 gave up its "the saving continues"
+     * tail in the same edit so the two cards are not both about the bill.
+     * The UV sentence is deleted outright, not parked: it was the client's own
+     * wording and he asked for it off the page.
+     *
+     * The hero is the retired Hurricane Protection photograph, restored on
+     * 2026-08-25 because the client judged it the better frame — it shows a
+     * wall of impact sliders on a South Florida elevation, where B99x2rnPTGk
+     * showed a dusk interior with the glass barely legible.
+     */
+    title: "Impact Windows & Doors, Hurricane Rated | South Florida",
+    description:
+      "Hurricane-rated impact windows and doors: energy efficiency, lower monthly bills and year-round security. Financing available. Licensed Miami-Dade contractor.",
+    summary: "Hurricane rated, energy efficient, quiet all year.",
+    intro:
+      "Impact windows and doors do several jobs at once in South Florida: they are engineered to withstand hurricane-force debris and pressure, they cut the solar heat gain that the air conditioning has to work against, and laminated impact glass measurably dampens street and aircraft noise. Living in Florida demands adequate protection for your home — and this is protection that works every day of the year, not only during the season.",
+    points: [
+      {
+        title: "Energy efficiency",
+        body: "Impact windows are engineered to minimize solar heat gain during summer and retain warmth inside your home during colder seasons. Reduced heat transfer means a room that holds its temperature instead of fighting the sun through the glass.",
+      },
+      {
+        title: "Lower monthly bills",
+        body: "Cooling runs almost year-round in South Florida, and the glass is where most of the heat gets in. Stopping it at the window rather than after it means the system cycles less to hold the same temperature — a saving that lands on the bill every month, not once at installation.",
+      },
+      {
+        title: "Storm-rated security",
+        body: "Impact glass not only withstands hurricanes but offers the highest level of protection to your home and its contents year-round when properly installed.",
+      },
+    ],
+    hero: "/atmosphere/hero-windows-and-doors.webp",
+    /**
+     * Indoor since 2026-08-19, at the client's request. It sits oddly beside
+     * kitchens and bathrooms on paper, but it is the right call for the
+     * reader: what a homeowner is buying is the room — the light, the quiet
+     * and the bill — and the window is the thing that changes it. The storm
+     * rating is on the page; it is no longer the shelf it is sold from.
+     */
+    category: "indoor",
+    legacyPath: "/windows-and-doors/",
+  },
 ];
 
 export const getService = (slug: string) => SERVICES.find((s) => s.slug === slug);
@@ -469,12 +476,12 @@ export const WHY_CHOOSE_US = [
     body: "We work with any budget, no matter how small. Financing is available and we offer our services with no money down.",
   },
   {
-    title: "Lower utility bills",
-    body: "Impact windows and doors reduce heat transfer, so the system works less to hold temperature — and the saving continues long after installation.",
-  },
-  {
     title: "More value in the home",
     body: "Homes with updated kitchens and impact-resistant features hold a higher market value and find buyers more quickly in the Florida market.",
+  },
+  {
+    title: "Lower utility bills",
+    body: "Impact windows and doors reduce heat transfer, so the system works less to hold temperature — and the saving continues long after installation.",
   },
 ];
 
@@ -522,7 +529,7 @@ export const FINANCING = {
 export const FAQS = [
   {
     q: "What services does Florida Green Improvements offer?",
-    a: "We cover hurricane-rated impact windows and doors, kitchen remodeling, bathroom remodeling, whole-home improvement, and outdoor renovation — pools, artificial turf, outdoor kitchens and pergolas.",
+    a: "We cover kitchen remodeling, bathroom remodeling, whole-home improvement, outdoor renovation — pools, artificial turf, outdoor kitchens and pergolas — and hurricane-rated impact windows and doors.",
   },
   {
     q: "Are your contractors licensed and insured?",
@@ -546,7 +553,7 @@ export const FAQS = [
   },
   {
     q: "Are your products environmentally friendly?",
-    a: "We prioritize sustainability and environmental responsibility when we select products. Energy-efficient windows and doors and the materials we specify for remodeling are chosen to reduce environmental impact as well as to last.",
+    a: "We prioritize sustainability and environmental responsibility when we select products. The materials we specify for remodeling and our energy-efficient windows and doors are chosen to reduce environmental impact as well as to last.",
   },
 ];
 

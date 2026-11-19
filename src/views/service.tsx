@@ -52,10 +52,15 @@ export function ServicePage({ locale, slug }: { locale: Locale; slug: string }) 
      links Google reads should say so. Padded from the rest of the catalogue so
      the block is never short. */
   const rest = SERVICES_T.filter((s) => s.slug !== service.slug);
-  const others = [
+  const picked = [
     ...rest.filter((s) => s.category === service.category),
     ...rest.filter((s) => s.category !== service.category),
   ].slice(0, 4);
+  /* Impact Windows & Doors always goes last, wherever it appears (client,
+     2026-11-19). Sibling-first ordering would otherwise put it mid-list on
+     the indoor pages. */
+  const LAST = "windows-and-doors";
+  const others = [...picked.filter((s) => s.slug !== LAST), ...picked.filter((s) => s.slug === LAST)];
 
   return (
     <>

@@ -167,7 +167,7 @@ const categories: Dictionary["categories"] = [
     short: "Interior",
     anchor: "indoor",
     blurb:
-      "Ventanas y puertas de impacto, cocinas, baños y mejoras para toda la casa, habitación por habitación, bajo un solo contrato.",
+      "Cocinas, baños, mejoras para toda la casa y ventanas y puertas de impacto, habitación por habitación, bajo un solo contrato.",
   },
   {
     id: "outdoor",
@@ -192,7 +192,7 @@ export const es: Dictionary = {
   faqs: [
     {
       q: "¿Qué servicios ofrece Florida Green Improvements?",
-      a: "Ofrecemos ventanas y puertas de impacto certificadas contra huracanes, remodelación de cocinas, remodelación de baños, mejoras para toda la casa y renovación exterior: piscinas, césped artificial, cocinas exteriores y pérgolas.",
+      a: "Ofrecemos remodelación de cocinas, remodelación de baños, mejoras para toda la casa, renovación exterior (piscinas, césped artificial, cocinas exteriores y pérgolas) y ventanas y puertas de impacto certificadas contra huracanes.",
     },
     {
       q: "¿Sus contratistas tienen licencia y seguro?",
@@ -216,7 +216,7 @@ export const es: Dictionary = {
     },
     {
       q: "¿Sus productos son ecológicos?",
-      a: "Damos prioridad a la sostenibilidad y a la responsabilidad ambiental al seleccionar los productos. Las ventanas y puertas de eficiencia energética y los materiales que especificamos para las remodelaciones se eligen para reducir el impacto ambiental y para durar.",
+      a: "Damos prioridad a la sostenibilidad y a la responsabilidad ambiental al seleccionar los productos. Los materiales que especificamos para las remodelaciones y nuestras ventanas y puertas de eficiencia energética se eligen para reducir el impacto ambiental y para durar.",
     },
   ],
   financing: {
@@ -259,19 +259,19 @@ export const es: Dictionary = {
       body: "Trabajamos con cualquier presupuesto, por pequeño que sea. Hay financiamiento disponible y ofrecemos nuestros servicios sin pago inicial.",
     },
     {
-      title: "Facturas de servicios más bajas",
-      body: "Las ventanas y puertas de impacto reducen la transferencia de calor, así el sistema trabaja menos para mantener la temperatura, y el ahorro continúa mucho después de la instalación.",
-    },
-    {
       title: "Más valor para su casa",
       body: "Las casas con cocinas actualizadas y elementos resistentes a impactos mantienen un valor de mercado más alto y encuentran comprador más rápido en el mercado de la Florida.",
+    },
+    {
+      title: "Facturas de servicios más bajas",
+      body: "Las ventanas y puertas de impacto reducen la transferencia de calor, así el sistema trabaja menos para mantener la temperatura, y el ahorro continúa mucho después de la instalación.",
     },
   ],
   meta: {
     ogLocale: "es_US",
-    title: `${BUSINESS.name} | Ventanas de impacto, cocinas y exteriores`,
+    title: `${BUSINESS.name} | Cocinas, exteriores y ventanas de impacto`,
     description:
-      "Contratista general con licencia en Miami-Dade y Broward. Ventanas y puertas de impacto contra huracanes, cocinas, baños, remodelaciones completas, piscinas, césped y espacios exteriores. Calificación de 5.0 en 44 reseñas de Google. Licencia CGC1529180.",
+      "Contratista general con licencia en Miami-Dade y Broward. Cocinas, baños, remodelaciones completas, piscinas, césped, espacios exteriores y ventanas y puertas de impacto contra huracanes. Calificación de 5.0 en 44 reseñas de Google. Licencia CGC1529180.",
     ogDescription:
       "Contratista general con licencia en North Miami Beach. Calificación de 5.0 en 44 reseñas de Google. Licencia CGC1529180.",
     twitterDescription:
@@ -289,13 +289,13 @@ export const es: Dictionary = {
   skipLink: "Saltar al contenido",
   home: {
     heroLede:
-      "Ventanas de impacto, cocinas y remodelaciones completas para hogares del sur de la Florida que tienen que sobrevivir la temporada y seguir luciendo así.",
+      "Cocinas, remodelaciones completas y ventanas de impacto para hogares del sur de la Florida que tienen que sobrevivir la temporada y seguir luciendo así.",
     licensedInsured: "Con licencia y seguro",
     area: "Miami-Dade y Broward",
     aboutEyebrow: "Nosotros",
     aboutHeading: "Un solo contratista para todo el trabajo.",
     aboutBody:
-      "Florida Green Improvements es un contratista general con licencia que trabaja en ventanas y puertas de impacto contra huracanes, remodelación de cocinas y baños, y renovación exterior. Un permiso, un calendario, un punto de contacto, desde el primer plano hasta la inspección final.",
+      "Florida Green Improvements es un contratista general con licencia que trabaja en remodelación de cocinas y baños, renovación exterior y ventanas y puertas de impacto contra huracanes. Un permiso, un calendario, un punto de contacto, desde el primer plano hasta la inspección final.",
     aboutCta: "Conozca la empresa",
     servicesHeading: "Servicios",
     processHeading: "Cómo funciona",
@@ -325,7 +325,7 @@ export const es: Dictionary = {
     heading: "Hecho por gente que contesta el teléfono",
     whoWeAre: "Quiénes somos",
     lead: "Florida Green Improvements ofrece servicios de construcción y mejoras para el hogar de alta calidad a un precio accesible. Como equipo de expertos, entregamos un trabajo excepcional y usamos nuestro conocimiento y experiencia para transformar su hogar.",
-    body: "Somos un contratista general con licencia en la Florida, lo que significa que una sola empresa se hace cargo del permiso, el calendario y la responsabilidad de todo el trabajo: ventanas y puertas de impacto contra huracanes, renovación interior completa y todo lo que está fuera de las paredes. Usted no tiene que coordinar cinco oficios. Solo llama a un número.",
+    body: "Somos un contratista general con licencia en la Florida, lo que significa que una sola empresa se hace cargo del permiso, el calendario y la responsabilidad de todo el trabajo: renovación interior completa, todo lo que está fuera de las paredes y ventanas y puertas de impacto contra huracanes. Usted no tiene que coordinar cinco oficios. Solo llama a un número.",
     onRecord: "Datos comprobables",
     trades: "Oficios bajo un solo contrato",
     ctaHeading: "¿Listo para transformar su espacio?",
@@ -349,7 +349,7 @@ export const es: Dictionary = {
   },
   footer: {
     blurb:
-      "Un contratista general con licencia en la Florida que trabaja en ventanas y puertas de impacto contra huracanes, remodelación de cocinas y baños, y renovación exterior en Miami-Dade y Broward.",
+      "Un contratista general con licencia en la Florida que trabaja en remodelación de cocinas y baños, renovación exterior y ventanas y puertas de impacto contra huracanes en Miami-Dade y Broward.",
     services: "Servicios",
     contact: "Contacto",
     onInstagram: "Florida Green Improvements en Instagram",
