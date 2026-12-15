@@ -32,9 +32,9 @@ export const en = {
   whyChooseUs: WHY_CHOOSE_US,
   meta: {
     ogLocale: "en_US",
-    title: `${BUSINESS.name} | Kitchens, Outdoor Living & Impact Windows`,
+    title: `${BUSINESS.name} | Kitchens, Bathrooms & Outdoor Living`,
     description:
-      "Licensed general contractor serving Miami-Dade and Broward. Kitchens, bathrooms, full remodels, pools, turf, outdoor living and hurricane-rated impact windows and doors. Rated 5.0 from 44 Google reviews. License CGC1529180.",
+      "Licensed general contractor serving Miami-Dade, Broward and Palm Beach. Kitchens, bathrooms, full remodels, turf, outdoor living and doors. Rated 5.0 from 44 Google reviews. License CGC1529180.",
     ogDescription:
       "Licensed general contractor in North Miami Beach. Rated 5.0 from 44 Google reviews. License CGC1529180.",
     twitterDescription:
@@ -44,21 +44,21 @@ export const en = {
     catalogName: "Home improvement services",
     aboutTitle: "About — Licensed General Contractor in North Miami Beach",
     aboutDescription:
-      "Florida Green Improvements is a licensed general contractor (CGC1529180) serving Miami-Dade and Broward, rated 5.0 from 44 Google reviews. One team, one permit, one point of contact.",
+      "Florida Green Improvements is a licensed general contractor (CGC1529180) serving Miami-Dade, Broward and Palm Beach, rated 5.0 from 44 Google reviews. One team, one permit, one point of contact.",
     contactTitle: "Contact & Free Estimates",
     contactDescription:
-      "Request a free estimate from Florida Green Improvements. Licensed Florida general contractor CGC1529180 serving Miami-Dade and Broward. Call (786) 238-1213.",
+      "Request a free estimate from Florida Green Improvements. Licensed Florida general contractor CGC1529180 serving Miami-Dade, Broward and Palm Beach. Call (786) 238-1213.",
   },
   skipLink: "Skip to content",
   home: {
     heroLede:
-      "Kitchens, full remodels and impact windows for South Florida homes that have to survive the season and still look like this.",
+      "Kitchens, full remodels and outdoor living for South Florida homes that have to survive the season and still look like this.",
     licensedInsured: "Licensed & insured",
-    area: "Miami-Dade & Broward",
+    area: "Miami-Dade, Broward and Palm Beach",
     aboutEyebrow: "About",
     aboutHeading: "One contractor for the whole job.",
     aboutBody:
-      "Florida Green Improvements is a licensed general contractor working across kitchen and bathroom remodeling, outdoor renovation and hurricane-rated impact windows and doors. One permit, one schedule, one point of contact — from the first drawing to the final inspection.",
+      "Florida Green Improvements is a licensed general contractor working across kitchen and bathroom remodeling, outdoor renovation and doors. One permit, one schedule, one point of contact — from the first drawing to the final inspection.",
     aboutCta: "About the company",
     servicesHeading: "Services",
     processHeading: "How it works",
@@ -84,11 +84,11 @@ export const en = {
   },
   about: {
     nav: "About",
-    eyebrow: "Since 2016",
+    eyebrow: "Since 2023",
     heading: "Built by people who answer the phone",
     whoWeAre: "Who we are",
     lead: "Florida Green Improvements offers high-quality home construction and improvement services at an affordable price. As a team of experts, we deliver exceptional craftsmanship, using our knowledge and experience to transform your home.",
-    body: "We are a licensed Florida general contractor, which means one company carries the permit, the schedule and the responsibility for the whole job — full interior renovation, everything outside the walls and hurricane-rated impact windows and doors. You are not managing five trades. You are calling one number.",
+    body: "We are a licensed Florida general contractor, which means one company carries the permit, the schedule and the responsibility for the whole job — full interior renovation, everything outside the walls and doors. You are not managing five trades. You are calling one number.",
     onRecord: "On the record",
     trades: "Trades under one contract",
     ctaHeading: "Ready to transform your living space?",
@@ -112,12 +112,12 @@ export const en = {
   },
   footer: {
     blurb:
-      "A licensed Florida general contractor working across kitchen and bathroom remodeling, outdoor renovation and hurricane-rated impact windows and doors in Miami-Dade and Broward.",
+      "A licensed Florida general contractor working across kitchen and bathroom remodeling, outdoor renovation and doors in Miami-Dade, Broward and Palm Beach.",
     services: "Services",
     contact: "Contact",
     onInstagram: "Florida Green Improvements on Instagram",
     onFacebook: "Florida Green Improvements on Facebook",
-    financing: "Financing & $0 down",
+    financing: "Financing",
     faq: "FAQ",
     siteBy: "Site by",
   },
@@ -138,7 +138,7 @@ export const en = {
   },
   financingUi: {
     heading: "Financing available",
-    subheading: "$0 down options",
+    subheading: "Ask us during the visit",
     cta: "Check your options",
   },
   faqUi: {
@@ -204,7 +204,7 @@ export const en = {
       close: "Close",
     },
     contact: {
-      showcase: ["Kitchens", "Bathrooms", "Remodeling", "Pools", "Outdoor living"],
+      showcase: ["Kitchens", "Bathrooms", "Remodeling", "Artificial turf", "Outdoor living"],
       offer: "Free estimate · No obligation",
       heading: "Tell us what you are planning",
       body: "We will come out, look at the work properly, and give you a number you can rely on.",

@@ -36,7 +36,7 @@ const SHOWCASE = [
   { src: "/showcase/kitchen.webp", pos: "50% 50%" },
   { src: "/showcase/bathroom.webp", pos: "50% 60%" },
   { src: "/showcase/remodeling.webp", pos: "50% 50%" },
-  { src: "/showcase/pool.webp", pos: "50% 72%" },
+  { src: "/showcase/artificial-turf.webp", pos: "50% 50%" },
   /* Was "Landscaping" over /showcase/landscape.webp. That service was retired
      on Aug 19 and its photograph deleted with it, so the slide now names the
      thing that absorbed the scope and shows the counter, the pergola and the

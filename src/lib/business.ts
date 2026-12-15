@@ -31,7 +31,7 @@ export const BUSINESS = {
   /** Google Business Profile coordinates for North Miami Beach 33162. */
   geo: { latitude: 25.9287, longitude: -80.1637 },
 
-  areaServed: ["Miami-Dade County", "Broward County", "North Miami Beach", "Miami", "Aventura"],
+  areaServed: ["Miami-Dade County", "Broward County", "Palm Beach County", "North Miami Beach", "Miami", "Aventura"],
 
   rating: { value: 5.0, count: 44, source: "Google" },
 
@@ -118,14 +118,14 @@ export const CATEGORIES: {
     short: "Indoor",
     anchor: "indoor",
     blurb:
-      "Kitchens, bathrooms, whole-home improvement, and impact windows and doors, room by room, under one contract.",
+      "Kitchens, bathrooms, whole-home improvement and doors, room by room, under one contract.",
   },
   {
     id: "outdoor",
     label: "Outdoor Renovation",
     short: "Outdoor",
     anchor: "outdoor",
-    blurb: "Pools, artificial turf, outdoor kitchens, pergolas and full outdoor living.",
+    blurb: "Artificial turf, outdoor kitchens, pergolas and full outdoor living.",
   },
 ];
 
@@ -163,7 +163,7 @@ export const SERVICES: Service[] = [
   {
     slug: "bathroom",
     name: "Bathroom",
-    title: "Bathroom Renovation in Miami-Dade & Broward",
+    title: "Bathroom Renovation in Miami-Dade, Broward & Palm Beach",
     description:
       "Complete bathroom renovation — fixtures, layout, tiling and plumbing. Free consultation and financing available. Licensed general contractor CGC1529180.",
     summary: "Fixtures, layout, tiling and plumbing in one scope.",
@@ -201,43 +201,6 @@ export const SERVICES: Service[] = [
     hero: "/atmosphere/hero-remodeling.webp",
     category: "indoor",
     legacyPath: "/remodeling/",
-  },
-  {
-    slug: "pool",
-    name: "Pools",
-    ctaName: "pool",
-    title: "Custom Pool Construction & Design in South Florida",
-    description:
-      "Custom pool construction built to your site and budget using concrete and premium materials. Licensed general contractor serving Miami-Dade and Broward.",
-    summary: "Built to your site and your budget, not a catalogue.",
-    intro:
-      "We tailor our pool construction and design to your preferences and budget without sacrificing quality or inflating cost. Our team builds custom pools using top-tier materials and modern construction techniques, so the result is durable as well as good-looking. No generic solutions.",
-    points: [
-      {
-        title: "Concrete",
-        body: "A durable and versatile material that allows the pool to be shaped to the site rather than the site to the pool.",
-      },
-      {
-        title: "Custom design",
-        body: "Drawn around your garden, your access and your budget from the first sketch — including a vanishing edge where the ground falls away and the site will carry one.",
-      },
-      { title: "Built to last", body: "Premium materials and current construction technique, for longevity in Florida conditions." },
-    ],
-    /**
-     * Both photographs replaced 2026-08-25. The client asked for an infinity
-     * pool and said it is the main event, so the hero is a vanishing edge over
-     * a bay and the plate is a still infinity pool at first light. What was
-     * there before — a freeform pool with a spa and a fence, and a kidney pool
-     * in front of a gabled house — was not what this page is selling.
-     *
-     * Custom design gained the vanishing-edge clause in the same round, so the
-     * page says what the photograph shows. It is hedged on purpose: an infinity
-     * edge needs a fall across the site, and promising one on flat ground is a
-     * promise the crew would have to break.
-     */
-    hero: "/atmosphere/hero-pool.webp",
-    category: "outdoor",
-    legacyPath: "/pool/",
   },
   {
     slug: "artificial-turf",
@@ -314,14 +277,14 @@ export const SERVICES: Service[] = [
     name: "Outdoor Living Renovation",
     title: "Outdoor Kitchens, Pergolas & Outdoor Living | Miami",
     description:
-      "Outdoor kitchens, pergolas, pools and full outdoor living renovation for South Florida homes, built by a licensed general contractor. Free estimates, financing available.",
-    summary: "Outdoor kitchens, pergolas, pools and full outdoor renovation.",
+      "Outdoor kitchens, pergolas, artificial turf and full outdoor living renovation for South Florida homes, built by a licensed general contractor. Free estimates, financing available.",
+    summary: "Outdoor kitchens, pergolas, turf and full outdoor renovation.",
     intro:
-      "A pool, an outdoor kitchen, a pergola and the ground between them are one project, not four. We design and build the whole outdoor living space under a single contract, so the pool shell and its plumbing, the paving, the structures, the services and the finishes are planned together and installed by one crew — and the pool is set into the space it belongs to rather than dropped into a garden that then has to be rebuilt around it.",
+      "An outdoor kitchen, a pergola, the lawn and the ground between them are one project, not four. We design and build the whole outdoor living space under a single contract, so the paving, the structures, the services and the finishes are planned together and installed by one crew.",
     points: [
       {
-        title: "Pools",
-        body: "A custom pool shaped to the plot rather than picked from a catalogue, with the shell, the decking, the coping and the equipment scoped alongside the paving and the structures instead of after them.",
+        title: "Artificial turf",
+        body: "A water-free lawn laid as part of the same job, with the base prepared alongside the paving and the structures instead of after them.",
       },
       {
         title: "Outdoor kitchens",
@@ -351,7 +314,13 @@ export const SERVICES: Service[] = [
    */
   {
     slug: "windows-and-doors",
-    name: "Impact Windows & Doors",
+    /**
+     * Dec 2026, at the client's request: Florida Green no longer does windows,
+     * so this page is now Doors only. The slug stays so the URL that ranks
+     * today keeps working. The copy is scope only: no ratings, no product
+     * claims, no warranties.
+     */
+    name: "Doors",
     /**
      * This page absorbed the retired Hurricane Protection page on 2026-08-19.
      * Nothing new was written for it: the storm, utility-bill and noise copy
@@ -376,24 +345,24 @@ export const SERVICES: Service[] = [
      * wall of impact sliders on a South Florida elevation, where B99x2rnPTGk
      * showed a dusk interior with the glass barely legible.
      */
-    title: "Impact Windows & Doors, Hurricane Rated | South Florida",
+    title: "Door Installation & Replacement | South Florida",
     description:
-      "Hurricane-rated impact windows and doors: energy efficiency, lower monthly bills and year-round security. Financing available. Licensed Miami-Dade contractor.",
-    summary: "Hurricane rated, energy efficient, quiet all year.",
+      "New doors and door replacement, installed by a licensed general contractor serving Miami-Dade, Broward and Palm Beach. Free estimates, financing available.",
+    summary: "Installed by one licensed contractor, as part of the job.",
     intro:
-      "Impact windows and doors do several jobs at once in South Florida: they are engineered to withstand hurricane-force debris and pressure, they cut the solar heat gain that the air conditioning has to work against, and laminated impact glass measurably dampens street and aircraft noise. Living in Florida demands adequate protection for your home — and this is protection that works every day of the year, not only during the season.",
+      "We install and replace doors on their own or as part of a renovation, under the same permit, schedule and contract as the rest of the work. The old door comes out, the opening and the frame are prepared, and the new door is fitted, trimmed and finished by one licensed general contractor.",
     points: [
       {
-        title: "Energy efficiency",
-        body: "Impact windows are engineered to minimize solar heat gain during summer and retain warmth inside your home during colder seasons. Reduced heat transfer means a room that holds its temperature instead of fighting the sun through the glass.",
+        title: "Fitted to the opening",
+        body: "The opening is measured before anything is ordered, and the frame is prepared so the new door closes and seals properly.",
       },
       {
-        title: "Lower monthly bills",
-        body: "Cooling runs almost year-round in South Florida, and the glass is where most of the heat gets in. Stopping it at the window rather than after it means the system cycles less to hold the same temperature — a saving that lands on the bill every month, not once at installation.",
+        title: "Part of the renovation",
+        body: "Doors are planned with the rest of the room, so the hardware, the trim and the finish are chosen alongside the floors and the walls.",
       },
       {
-        title: "Storm-rated security",
-        body: "Impact glass not only withstands hurricanes but offers the highest level of protection to your home and its contents year-round when properly installed.",
+        title: "One licensed contractor",
+        body: "The permit where one is needed, the schedule and the responsibility sit with a single Florida certified general contractor.",
       },
     ],
     hero: "/atmosphere/hero-windows-and-doors.webp",
@@ -445,8 +414,8 @@ export const RENOVATION_CATEGORIES = [
     href: "/services/outdoor-living",
   },
   {
-    label: "Impact Windows & Doors",
-    service: "Impact Windows & Doors",
+    label: "Doors",
+    service: "Doors",
     href: "/services/windows-and-doors",
   },
 ];
@@ -473,15 +442,15 @@ export const WHY_CHOOSE_US = [
   },
   {
     title: "Affordable solutions",
-    body: "We work with any budget, no matter how small. Financing is available and we offer our services with no money down.",
+    body: "Financing is available through the banks and financing programs we work with, subject to the lender's approval.",
   },
   {
     title: "More value in the home",
-    body: "Homes with updated kitchens and impact-resistant features hold a higher market value and find buyers more quickly in the Florida market.",
+    body: "Homes with updated kitchens and bathrooms hold a higher market value and find buyers more quickly in the Florida market.",
   },
   {
     title: "Lower utility bills",
-    body: "Impact windows and doors reduce heat transfer, so the system works less to hold temperature — and the saving continues long after installation.",
+    body: "Artificial turf needs no irrigation, no mowing and no feed, so the lawn stops adding to the monthly bills.",
   },
 ];
 
@@ -497,14 +466,10 @@ export const WHY_CHOOSE_US = [
  */
 export const FINANCING = {
   eyebrow: "Financing",
-  heading: "Financing available. $0 down options available.",
+  heading: "Financing available.",
   intro:
     "To maintain, repair or renovate your home, you can secure a home improvement loan. There are several funding options and each is worth weighing properly. Talk to us and we will arrange for someone to walk you through the options and find the best approach for your project.",
   cards: [
-    {
-      title: "$0 down options",
-      body: "We cater to all budgets, regardless of size, and offer our services without requiring any upfront payment.",
-    },
     {
       title: "Flexible financing",
       body: "Financing arranged around your project, so the work can start without upfront strain on your household budget.",
@@ -516,7 +481,7 @@ export const FINANCING = {
   ],
   /** Eligibility is not ours to promise. This line stays wherever terms appear. */
   disclaimer:
-    "Financing and $0 down options are subject to approval and to the terms of the finance provider. Ask us and we will confirm what is available for your project.",
+    "Financing is subject to the lender's approval and terms. Ask us during the visit to your home and we will confirm what is available for your project.",
 };
 
 /**
@@ -529,7 +494,7 @@ export const FINANCING = {
 export const FAQS = [
   {
     q: "What services does Florida Green Improvements offer?",
-    a: "We cover kitchen remodeling, bathroom remodeling, whole-home improvement, outdoor renovation — pools, artificial turf, outdoor kitchens and pergolas — and hurricane-rated impact windows and doors.",
+    a: "We cover kitchen remodeling, bathroom remodeling, whole-home improvement, outdoor renovation — artificial turf, outdoor kitchens and pergolas — and door installation.",
   },
   {
     q: "Are your contractors licensed and insured?",
@@ -545,15 +510,15 @@ export const FAQS = [
   },
   {
     q: "Do you offer financing?",
-    a: "Yes. Financing is available and $0 down options are available. Contact us and we will arrange for someone to talk through the financing options and help you decide which suits your project. Approval and terms are set by the finance provider.",
+    a: "Yes. Financing is available through the banks and financing programs we work with, subject to the lender's approval. Ask us about it during the visit to your home.",
   },
   {
     q: "Which areas do you serve?",
-    a: `We work across ${BUSINESS.areaServed.slice(0, 2).join(" and ")}, including ${BUSINESS.address.locality}, Miami and Aventura.`,
+    a: `We work across Miami-Dade, Broward and Palm Beach counties, including ${BUSINESS.address.locality}, Miami and Aventura.`,
   },
   {
     q: "Are your products environmentally friendly?",
-    a: "We prioritize sustainability and environmental responsibility when we select products. The materials we specify for remodeling and our energy-efficient windows and doors are chosen to reduce environmental impact as well as to last.",
+    a: "We prioritize sustainability and environmental responsibility when we select products. The materials we specify for remodeling are chosen to reduce environmental impact as well as to last.",
   },
 ];
 
@@ -629,6 +594,11 @@ export const LEGACY_REDIRECTS: { from: string; to: string }[] = [
   { from: "/impact-window-hurricane-protection", to: "/services/windows-and-doors" },
   { from: "/services/impact-window-hurricane-protection", to: "/services/windows-and-doors" },
   { from: "/landscape", to: "/services/outdoor-living" },
+  /* Dec 2026: Florida Green does not build pools. The service page is gone;
+     both the WordPress path and the /services/ URL land on Outdoor Living. */
+  { from: "/pool", to: "/services/outdoor-living" },
+  { from: "/services/pool", to: "/services/outdoor-living" },
+  { from: "/es/services/pool", to: "/es/services/outdoor-living" },
   { from: "/services/landscape", to: "/services/outdoor-living" },
   /**
    * Q-02, closed 2026-08-19: the turf slug lost its misspelling. `legacyPath`
