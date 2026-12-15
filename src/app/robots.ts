@@ -9,21 +9,21 @@ const SITE = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.floridagreenimprov
  * keeps full access. This is voluntary compliance, not a security control: it
  * only reduces load from bots that honor robots.txt (most of the ones listed
  * do), and does nothing against a scraper that ignores the file entirely.
+ *
+ * Dec 2026, at the client's request: OAI-SearchBot, ChatGPT-User,
+ * PerplexityBot, PerplexityUser and Google-Extended are allowed again, so
+ * ChatGPT, Perplexity and Gemini can read the site and link to it in their
+ * answers. Training crawlers (GPTBot, CCBot, ClaudeBot...) stay blocked.
  */
 const DISALLOWED_CRAWLERS = [
   "GPTBot",
-  "ChatGPT-User",
-  "OAI-SearchBot",
   "CCBot",
   "Bytespider",
-  "PerplexityBot",
-  "PerplexityUser",
   "ClaudeBot",
   "Claude-Web",
   "anthropic-ai",
   "Amazonbot",
   "Applebot-Extended",
-  "Google-Extended",
   "Meta-ExternalAgent",
   "Meta-ExternalFetcher",
   "Diffbot",
