@@ -179,7 +179,7 @@ export function ContactBlock({
             >
               <Image
                 src={SHOWCASE[index].src}
-                alt=""
+                alt={t.showcaseAlt[index] ?? ""}
                 fill
                 sizes="(max-width: 1024px) 100vw, 560px"
                 quality={82}

@@ -92,7 +92,7 @@ export function Home({ locale }: { locale: Locale }) {
                 painted first; the video layers on top of it. */}
             <Image
               src={HERO_POSTER}
-              alt=""
+              alt={t.imageAlt[HERO_POSTER] ?? ""}
               fill
               priority
               sizes="100vw"
@@ -211,7 +211,7 @@ export function Home({ locale }: { locale: Locale }) {
                 <div className="relative aspect-[4/5] overflow-hidden surface">
                   <Image
                     src="/atmosphere/statement-luxury.webp"
-                    alt=""
+                    alt={t.imageAlt["/atmosphere/statement-luxury.webp"] ?? ""}
                     fill
                     sizes="(max-width: 1024px) 100vw, 400px"
                     quality={72}
@@ -282,6 +282,7 @@ export function Home({ locale }: { locale: Locale }) {
                       meta: cat.short,
                       href: localePath(locale, `/services/${s.slug}`),
                       src: showcaseSrc(s),
+                      alt: t.imageAlt[showcaseSrc(s)] ?? "",
                     }))}
                   />
                 </Reveal>
@@ -315,7 +316,7 @@ export function Home({ locale }: { locale: Locale }) {
                     <div className="relative mb-8 aspect-[4/3] overflow-hidden surface">
                       <Image
                         src={step.img}
-                        alt=""
+                        alt={t.imageAlt[step.img] ?? ""}
                         fill
                         sizes="(max-width: 768px) 100vw, 33vw"
                         quality={70}

@@ -34,7 +34,7 @@ export function AboutPage({ locale }: { locale: Locale }) {
       <main id="main">
         <section className="relative flex min-h-[62svh] items-end overflow-hidden">
           <div className="absolute inset-0">
-            <Image src="/showcase/about.webp" alt="" fill priority sizes="100vw" quality={74}
+            <Image src="/showcase/about.webp" alt={t.imageAlt["/showcase/about.webp"] ?? ""} fill priority sizes="100vw" quality={74}
               className="object-cover opacity-[1] [filter:saturate(1.04)_contrast(1.03)]" />
             <div className="hero-wash-compact" />
             <div className="absolute inset-0 bg-[radial-gradient(100%_75%_at_80%_20%,rgba(39,107,74,.13),transparent_66%)] mix-blend-multiply" />

@@ -160,6 +160,32 @@ const categories: Dictionary["categories"] = [
 const byCategory = (id: CategoryId) => services.filter((s) => s.category === id);
 
 export const es: Dictionary = {
+  /**
+   * Alt text by image path (Dec 2026). Every photograph on the site is
+   * licensed stock (see the CREDITS.json files), so each one describes what
+   * is in the picture and never calls it a Florida Green project.
+   * Background photographs behind text keep alt="" on purpose.
+   */
+  imageAlt: {
+    "/atmosphere/hero-luxury.webp": "Casa moderna blanca con ventanales de piso a techo y césped verde",
+    "/atmosphere/statement-luxury.webp": "Sala de doble altura con escalera de vidrio y lámpara colgante",
+    "/process/plan.webp": "Planos de obra con un lápiz y una regla de escala",
+    "/process/design.webp": "Muestras de piedra, azulejo y acabados una junto a otra",
+    "/process/build.webp": "Sala con paredes revestidas de madera, chimenea y candelabros",
+    "/showcase/about.webp": "Casa moderna de una planta con un gran césped y una terraza exterior",
+    "/showcase/kitchen.webp": "Isla de cocina con encimera de mármol, taburetes y estufa de gas",
+    "/showcase/bathroom.webp": "Bañera blanca exenta sobre piso de mármol junto a un ventanal",
+    "/showcase/remodeling.webp": "Sala con sofá seccional gris, estanterías empotradas y puertas corredizas de vidrio",
+    "/showcase/artificial-turf.webp": "Patio con césped artificial, pasos de piedra y sillas de exterior",
+    "/showcase/outdoor-living.webp": "Cocina exterior con encimera de piedra y placa de cocción bajo una pérgola",
+    "/showcase/windows-and-doors.webp": "Espacio abierto con piso de madera y puertas de vidrio de piso a techo",
+    "/atmosphere/hero-kitchen.webp": "Cocina blanca con isla de mármol en cascada, taburetes dorados y lámparas colgantes",
+    "/atmosphere/hero-bathroom.webp": "Baño de mármol con bañera exenta, espejo de marco dorado y mueble de madera",
+    "/atmosphere/hero-remodeling.webp": "Sala luminosa con techo abovedado, chimenea y piso de madera clara",
+    "/atmosphere/hero-artificial-turf.webp": "Franja de césped artificial entre losas de piedra y grava",
+    "/atmosphere/hero-outdoor-living.webp": "Terraza cubierta con cocina exterior y parrilla frente al patio",
+    "/atmosphere/hero-windows-and-doors.webp": "Casa moderna de dos plantas con grandes puertas corredizas de vidrio en ambos pisos",
+  } as Record<string, string>,
   licenseLabel: "Contratista General Certificado de la Florida",
   tagline: "Abra la puerta a la casa de sus sueños",
   license: "Licencia",
@@ -426,6 +452,7 @@ export const es: Dictionary = {
     },
     contact: {
       showcase: ["Cocinas", "Baños", "Remodelación", "Césped artificial", "Espacios exteriores"],
+      showcaseAlt: ["Isla de cocina con encimera de mármol, taburetes y estufa de gas", "Bañera blanca exenta sobre piso de mármol junto a un ventanal", "Sala con sofá seccional gris, estanterías empotradas y puertas corredizas de vidrio", "Patio con césped artificial, pasos de piedra y sillas de exterior", "Cocina exterior con encimera de piedra y placa de cocción bajo una pérgola"],
       offer: "Estimado gratis · Sin compromiso",
       heading: "Cuéntenos qué tiene en mente",
       body: "Iremos a ver el trabajo con calma y le daremos un precio en el que puede confiar.",

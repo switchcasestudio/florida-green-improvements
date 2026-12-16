@@ -19,6 +19,32 @@ import {
  * data only. Everything else is read by Server Components and never ships.
  */
 export const en = {
+  /**
+   * Alt text by image path (Dec 2026). Every photograph on the site is
+   * licensed stock (see the CREDITS.json files), so each one describes what
+   * is in the picture and never calls it a Florida Green project.
+   * Background photographs behind text keep alt="" on purpose.
+   */
+  imageAlt: {
+    "/atmosphere/hero-luxury.webp": "Modern white house with floor-to-ceiling windows and a green lawn",
+    "/atmosphere/statement-luxury.webp": "Double-height living room with a glass staircase and a pendant chandelier",
+    "/process/plan.webp": "Construction drawings with a pencil and a scale ruler",
+    "/process/design.webp": "Stone, tile and finish samples laid out side by side",
+    "/process/build.webp": "Living room with wood-paneled walls, a fireplace and chandeliers",
+    "/showcase/about.webp": "Modern single-story house with a large lawn and an outdoor terrace",
+    "/showcase/kitchen.webp": "Kitchen island with a marble countertop, bar stools and a gas range",
+    "/showcase/bathroom.webp": "Freestanding white bathtub on a marble floor beside a large window",
+    "/showcase/remodeling.webp": "Living room with a gray sectional sofa, built-in shelves and sliding glass doors",
+    "/showcase/artificial-turf.webp": "Backyard with artificial turf, stepping stones and outdoor chairs",
+    "/showcase/outdoor-living.webp": "Outdoor kitchen with a stone counter and cooktop under a pergola",
+    "/showcase/windows-and-doors.webp": "Open living space with wood floors and floor-to-ceiling glass doors",
+    "/atmosphere/hero-kitchen.webp": "White kitchen with a marble waterfall island, gold bar stools and pendant lights",
+    "/atmosphere/hero-bathroom.webp": "Marble bathroom with a freestanding tub, a gold-framed mirror and a wood vanity",
+    "/atmosphere/hero-remodeling.webp": "Bright living room with a vaulted ceiling, a fireplace and light wood floors",
+    "/atmosphere/hero-artificial-turf.webp": "Strip of artificial turf between stone pavers and gravel",
+    "/atmosphere/hero-outdoor-living.webp": "Covered patio with an outdoor kitchen and grill facing the backyard",
+    "/atmosphere/hero-windows-and-doors.webp": "Modern two-story house with large sliding glass doors on both floors",
+  } as Record<string, string>,
   licenseLabel: BUSINESS.licenseLabel as string,
   tagline: BUSINESS.tagline as string,
   license: "License",
@@ -205,6 +231,7 @@ export const en = {
     },
     contact: {
       showcase: ["Kitchens", "Bathrooms", "Remodeling", "Artificial turf", "Outdoor living"],
+      showcaseAlt: ["Kitchen island with a marble countertop, bar stools and a gas range", "Freestanding white bathtub on a marble floor beside a large window", "Living room with a gray sectional sofa, built-in shelves and sliding glass doors", "Backyard with artificial turf, stepping stones and outdoor chairs", "Outdoor kitchen with a stone counter and cooktop under a pergola"],
       offer: "Free estimate · No obligation",
       heading: "Tell us what you are planning",
       body: "We will come out, look at the work properly, and give you a number you can rely on.",
