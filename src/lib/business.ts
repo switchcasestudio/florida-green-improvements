@@ -33,7 +33,7 @@ export const BUSINESS = {
 
   areaServed: ["Miami-Dade County", "Broward County", "Palm Beach County", "North Miami Beach", "Miami", "Aventura"],
 
-  rating: { value: 5.0, count: 44, source: "Google" },
+  rating: { value: 4.7, count: 49, source: "Google" },
 
   social: {
     instagram: "https://www.instagram.com/florida_green_improvements/",
@@ -186,7 +186,7 @@ export const SERVICES: Service[] = [
     name: "Home Improvement",
     title: "Home Improvement & Interior Remodeling in Miami",
     description:
-      "Full interior renovation — kitchens, bathrooms and living spaces — by a licensed Florida general contractor. Rated 5.0 from 44 Google reviews.",
+      "Full interior renovation — kitchens, bathrooms and living spaces — by a licensed Florida general contractor. Rated 4.7 from 49 Google reviews.",
     summary: "Whole-home interior renovation under one contract.",
     intro:
       "Our interior renovation work covers everything from remodeling kitchens and bathrooms to redesigning living spaces. The focus is craftsmanship and finish: interiors that work the way you live and hold their quality years after the job closes.",

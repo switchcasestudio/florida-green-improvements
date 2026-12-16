@@ -88,7 +88,7 @@ export function GoogleReviews({ locale }: { locale: Locale }) {
               <div>
                 <p className="flex items-center gap-2 font-display text-[1.5rem] uppercase leading-none text-ink">
                   {rating.value.toFixed(1)}
-                  <Stars rating={5} label={t.reviews.stars(5)} />
+                  <Stars rating={Math.round(rating.value)} label={t.reviews.stars(rating.value)} />
                 </p>
                 <p className="mt-2 font-data text-[11px] uppercase tracking-[0.09em] text-mute">
                   {rating.count} {t.googleReviews}

@@ -78,7 +78,7 @@ const SERVICE_COPY: Record<string, ServiceCopy> = {
     name: "Mejoras para el hogar",
     title: "Mejoras para el hogar y remodelación interior en Miami",
     description:
-      "Renovación interior completa de cocinas, baños y áreas de estar, por un contratista general con licencia en la Florida. Calificación de 5.0 en 44 reseñas de Google.",
+      "Renovación interior completa de cocinas, baños y áreas de estar, por un contratista general con licencia en la Florida. Calificación de 4.7 en 49 reseñas de Google.",
     summary: "Renovación interior de toda la casa bajo un solo contrato.",
     intro:
       "Nuestro trabajo de renovación interior abarca desde la remodelación de cocinas y baños hasta el rediseño de las áreas de estar. Nos enfocamos en la calidad de la obra y de los acabados: interiores que funcionan como usted vive y que conservan su calidad años después de terminar el trabajo.",
@@ -246,17 +246,17 @@ export const es: Dictionary = {
     ogLocale: "es_US",
     title: `${BUSINESS.name} | Cocinas, baños y espacios exteriores`,
     description:
-      "Contratista general con licencia en Miami-Dade, Broward y Palm Beach. Cocinas, baños, remodelaciones completas, césped, espacios exteriores y puertas. Calificación de 5.0 en 44 reseñas de Google. Licencia CGC1529180.",
+      "Contratista general con licencia en Miami-Dade, Broward y Palm Beach. Cocinas, baños, remodelaciones completas, césped, espacios exteriores y puertas. Calificación de 4.7 en 49 reseñas de Google. Licencia CGC1529180.",
     ogDescription:
-      "Contratista general con licencia en North Miami Beach. Calificación de 5.0 en 44 reseñas de Google. Licencia CGC1529180.",
+      "Contratista general con licencia en North Miami Beach. Calificación de 4.7 en 49 reseñas de Google. Licencia CGC1529180.",
     twitterDescription:
-      "Contratista general con licencia en North Miami Beach. Calificación de 5.0 en 44 reseñas de Google.",
+      "Contratista general con licencia en North Miami Beach. Calificación de 4.7 en 49 reseñas de Google.",
     ogAlt:
-      "Florida Green Improvements, contratista general con licencia en North Miami Beach, Florida. Licencia CGC1529180. Calificación de 5.0 en 44 reseñas de Google.",
+      "Florida Green Improvements, contratista general con licencia en North Miami Beach, Florida. Licencia CGC1529180. Calificación de 4.7 en 49 reseñas de Google.",
     catalogName: "Servicios de mejoras para el hogar",
     aboutTitle: "Nosotros: contratista general con licencia en North Miami Beach",
     aboutDescription:
-      "Florida Green Improvements es un contratista general con licencia (CGC1529180) en Miami-Dade, Broward y Palm Beach, con calificación de 5.0 en 44 reseñas de Google. Un equipo, un permiso, un punto de contacto.",
+      "Florida Green Improvements es un contratista general con licencia (CGC1529180) en Miami-Dade, Broward y Palm Beach, con calificación de 4.7 en 49 reseñas de Google. Un equipo, un permiso, un punto de contacto.",
     contactTitle: "Contacto y estimados gratis",
     contactDescription:
       "Solicite un estimado gratis a Florida Green Improvements. Contratista general con licencia en la Florida, CGC1529180, en Miami-Dade, Broward y Palm Beach. Llame al (786) 238-1213.",

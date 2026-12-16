@@ -34,17 +34,17 @@ export const en = {
     ogLocale: "en_US",
     title: `${BUSINESS.name} | Kitchens, Bathrooms & Outdoor Living`,
     description:
-      "Licensed general contractor serving Miami-Dade, Broward and Palm Beach. Kitchens, bathrooms, full remodels, turf, outdoor living and doors. Rated 5.0 from 44 Google reviews. License CGC1529180.",
+      "Licensed general contractor serving Miami-Dade, Broward and Palm Beach. Kitchens, bathrooms, full remodels, turf, outdoor living and doors. Rated 4.7 from 49 Google reviews. License CGC1529180.",
     ogDescription:
-      "Licensed general contractor in North Miami Beach. Rated 5.0 from 44 Google reviews. License CGC1529180.",
+      "Licensed general contractor in North Miami Beach. Rated 4.7 from 49 Google reviews. License CGC1529180.",
     twitterDescription:
-      "Licensed general contractor in North Miami Beach. Rated 5.0 from 44 Google reviews.",
+      "Licensed general contractor in North Miami Beach. Rated 4.7 from 49 Google reviews.",
     ogAlt:
-      "Florida Green Improvements — licensed general contractor, North Miami Beach, Florida. License CGC1529180. Rated 5.0 from 44 Google reviews.",
+      "Florida Green Improvements — licensed general contractor, North Miami Beach, Florida. License CGC1529180. Rated 4.7 from 49 Google reviews.",
     catalogName: "Home improvement services",
     aboutTitle: "About — Licensed General Contractor in North Miami Beach",
     aboutDescription:
-      "Florida Green Improvements is a licensed general contractor (CGC1529180) serving Miami-Dade, Broward and Palm Beach, rated 5.0 from 44 Google reviews. One team, one permit, one point of contact.",
+      "Florida Green Improvements is a licensed general contractor (CGC1529180) serving Miami-Dade, Broward and Palm Beach, rated 4.7 from 49 Google reviews. One team, one permit, one point of contact.",
     contactTitle: "Contact & Free Estimates",
     contactDescription:
       "Request a free estimate from Florida Green Improvements. Licensed Florida general contractor CGC1529180 serving Miami-Dade, Broward and Palm Beach. Call (786) 238-1213.",
