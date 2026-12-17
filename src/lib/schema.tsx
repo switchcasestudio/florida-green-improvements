@@ -54,13 +54,6 @@ export function businessSchema(locale: Locale) {
       opens: h.opens,
       closes: h.closes,
     })),
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: BUSINESS.rating.value,
-      reviewCount: BUSINESS.rating.count,
-      bestRating: 5,
-      worstRating: 1,
-    },
     hasCredential: {
       "@type": "EducationalOccupationalCredential",
       credentialCategory: "license",
@@ -104,8 +97,9 @@ export function serviceSchema(service: Service, locale: Locale) {
  *
  * No Review markup ships alongside it. Two of the three Google reviews are
  * shown as exact excerpts, and marking up a truncated quote as a full
- * `reviewBody` is the kind of thing that costs a site its rich results. The
- * AggregateRating in businessSchema() already carries the 5.0 / 44.
+ * `reviewBody` is the kind of thing that costs a site its rich results. No
+ * AggregateRating either (removed Dec 2026): a hard-coded figure goes out of
+ * date, and Google does not show star ratings a business publishes about itself.
  */
 export function faqSchema(locale: Locale) {
   return {

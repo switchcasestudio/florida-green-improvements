@@ -79,7 +79,7 @@ export function ServicePage({ locale, slug }: { locale: Locale; slug: string }) 
           <div className="absolute inset-0">
             <Image
               src={service.hero}
-              alt=""
+              alt={t.imageAlt[service.hero] ?? ""}
               fill
               priority
               sizes="100vw"
@@ -131,7 +131,7 @@ export function ServicePage({ locale, slug }: { locale: Locale; slug: string }) 
                 <div className="surface relative aspect-[16/10] w-full overflow-hidden border border-line/60">
                   <Image
                     src={showcaseSrc(service)}
-                    alt=""
+                    alt={t.imageAlt[showcaseSrc(service)] ?? ""}
                     fill
                     sizes="(max-width: 768px) 100vw, 900px"
                     quality={82}

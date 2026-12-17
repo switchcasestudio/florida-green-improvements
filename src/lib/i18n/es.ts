@@ -15,25 +15,25 @@ type ServiceCopy = Pick<Service, "name" | "title" | "description" | "summary" | 
 
 const SERVICE_COPY: Record<string, ServiceCopy> = {
   "windows-and-doors": {
-    name: "Ventanas y puertas de impacto",
-    title: "Ventanas y puertas de impacto contra huracanes | Sur de la Florida",
+    name: "Puertas",
+    title: "Instalación y cambio de puertas | Sur de la Florida",
     description:
-      "Ventanas y puertas de impacto certificadas contra huracanes: eficiencia energética, facturas mensuales más bajas y seguridad todo el año. Financiamiento disponible. Contratista con licencia en Miami-Dade.",
-    summary: "Resistentes a huracanes, eficientes y silenciosas todo el año.",
+      "Puertas nuevas y cambio de puertas, instaladas por un contratista general con licencia en Miami-Dade, Broward y Palm Beach. Estimados gratis, financiamiento disponible.",
+    summary: "Instaladas por un solo contratista con licencia, como parte del trabajo.",
     intro:
-      "Las ventanas y puertas de impacto cumplen varias funciones a la vez en el sur de la Florida: están diseñadas para resistir los escombros y la presión de los huracanes, reducen el calor solar contra el que tiene que trabajar el aire acondicionado, y el vidrio laminado de impacto atenúa de forma notable el ruido de la calle y de los aviones. Vivir en la Florida exige proteger bien su hogar, y esta es una protección que funciona todos los días del año, no solo durante la temporada.",
+      "Instalamos y cambiamos puertas por sí solas o como parte de una renovación, con el mismo permiso, calendario y contrato que el resto del trabajo. Se retira la puerta vieja, se preparan el hueco y el marco, y un solo contratista general con licencia coloca, remata y termina la puerta nueva.",
     points: [
       {
-        title: "Eficiencia energética",
-        body: "Las ventanas de impacto están diseñadas para minimizar el calor solar en verano y conservar el calor dentro de su hogar en las épocas más frías. Menos transferencia de calor significa una habitación que mantiene su temperatura en lugar de luchar contra el sol a través del vidrio.",
+        title: "A la medida del hueco",
+        body: "El hueco se mide antes de pedir nada, y el marco se prepara para que la puerta nueva cierre y selle bien.",
       },
       {
-        title: "Facturas mensuales más bajas",
-        body: "En el sur de la Florida el aire acondicionado funciona casi todo el año, y el vidrio es por donde entra la mayor parte del calor. Detenerlo en la ventana, y no después, hace que el sistema trabaje menos para mantener la misma temperatura: un ahorro que se nota en la factura cada mes, no una sola vez al instalarlas.",
+        title: "Parte de la renovación",
+        body: "Las puertas se planifican con el resto del espacio, así los herrajes, los remates y el acabado se eligen junto con los pisos y las paredes.",
       },
       {
-        title: "Seguridad contra tormentas",
-        body: "El vidrio de impacto no solo resiste los huracanes: bien instalado, ofrece el más alto nivel de protección a su hogar y a sus pertenencias durante todo el año.",
+        title: "Un solo contratista con licencia",
+        body: "El permiso cuando hace falta, el calendario y la responsabilidad quedan en manos de un único contratista general certificado de la Florida.",
       },
     ],
   },
@@ -62,7 +62,7 @@ const SERVICE_COPY: Record<string, ServiceCopy> = {
   },
   bathroom: {
     name: "Baño",
-    title: "Renovación de baños en Miami-Dade y Broward",
+    title: "Renovación de baños en Miami-Dade, Broward y Palm Beach",
     description:
       "Renovación completa de baños: accesorios, distribución, azulejos y plomería. Consulta gratis y financiamiento disponible. Contratista general con licencia CGC1529180.",
     summary: "Accesorios, distribución, azulejos y plomería en un solo proyecto.",
@@ -78,7 +78,7 @@ const SERVICE_COPY: Record<string, ServiceCopy> = {
     name: "Mejoras para el hogar",
     title: "Mejoras para el hogar y remodelación interior en Miami",
     description:
-      "Renovación interior completa de cocinas, baños y áreas de estar, por un contratista general con licencia en la Florida. Calificación de 5.0 en 44 reseñas de Google.",
+      "Renovación interior completa de cocinas, baños y áreas de estar, por un contratista general con licencia en la Florida. Calificación de 4.7 en 49 reseñas de Google.",
     summary: "Renovación interior de toda la casa bajo un solo contrato.",
     intro:
       "Nuestro trabajo de renovación interior abarca desde la remodelación de cocinas y baños hasta el rediseño de las áreas de estar. Nos enfocamos en la calidad de la obra y de los acabados: interiores que funcionan como usted vive y que conservan su calidad años después de terminar el trabajo.",
@@ -89,27 +89,6 @@ const SERVICE_COPY: Record<string, ServiceCopy> = {
       },
       { title: "Áreas de estar", body: "Reconfiguración, acabados y muebles empotrados diseñados en torno a la estructura existente." },
       { title: "Un solo contratista", body: "Un único contratista general con licencia a cargo del permiso, el calendario y la responsabilidad." },
-    ],
-  },
-  pool: {
-    name: "Piscinas",
-    ctaName: "piscina",
-    title: "Construcción y diseño de piscinas en el sur de la Florida",
-    description:
-      "Construcción de piscinas a la medida de su terreno y presupuesto, con concreto y materiales de primera. Contratista general con licencia en Miami-Dade y Broward.",
-    summary: "Hechas a la medida de su terreno y su presupuesto, no de un catálogo.",
-    intro:
-      "Adaptamos la construcción y el diseño de su piscina a sus preferencias y a su presupuesto, sin sacrificar calidad ni inflar el costo. Nuestro equipo construye piscinas a la medida con materiales de primera y técnicas de construcción modernas, para que el resultado sea tan duradero como atractivo. Sin soluciones genéricas.",
-    points: [
-      {
-        title: "Concreto",
-        body: "Un material duradero y versátil que permite dar forma a la piscina según el terreno, y no al terreno según la piscina.",
-      },
-      {
-        title: "Diseño a la medida",
-        body: "Pensado en torno a su jardín, su acceso y su presupuesto desde el primer boceto, incluido un borde infinito donde el terreno descienda y el lugar lo permita.",
-      },
-      { title: "Hecha para durar", body: "Materiales de primera y técnicas de construcción actuales, para una larga vida en las condiciones de la Florida." },
     ],
   },
   "artificial-turf": {
@@ -136,14 +115,14 @@ const SERVICE_COPY: Record<string, ServiceCopy> = {
     name: "Renovación de espacios exteriores",
     title: "Cocinas exteriores, pérgolas y espacios exteriores | Miami",
     description:
-      "Cocinas exteriores, pérgolas, piscinas y renovación completa de espacios exteriores para hogares del sur de la Florida, por un contratista general con licencia. Estimados gratis, financiamiento disponible.",
-    summary: "Cocinas exteriores, pérgolas, piscinas y renovación exterior completa.",
+      "Cocinas exteriores, pérgolas, césped artificial y renovación completa de espacios exteriores para hogares del sur de la Florida, por un contratista general con licencia. Estimados gratis, financiamiento disponible.",
+    summary: "Cocinas exteriores, pérgolas, césped y renovación exterior completa.",
     intro:
-      "Una piscina, una cocina exterior, una pérgola y el terreno entre ellas son un solo proyecto, no cuatro. Diseñamos y construimos todo el espacio exterior bajo un solo contrato, de modo que la estructura de la piscina y su plomería, el pavimento, las estructuras, las instalaciones y los acabados se planifican juntos y los instala una sola cuadrilla, y la piscina se integra en el espacio al que pertenece en lugar de colocarse en un jardín que luego hay que rehacer a su alrededor.",
+      "Una cocina exterior, una pérgola, el césped y el terreno entre ellos son un solo proyecto, no cuatro. Diseñamos y construimos todo el espacio exterior bajo un solo contrato, de modo que el pavimento, las estructuras, las instalaciones y los acabados se planifican juntos y los instala una sola cuadrilla.",
     points: [
       {
-        title: "Piscinas",
-        body: "Una piscina a la medida, adaptada al terreno en lugar de elegida de un catálogo, con la estructura, la cubierta, el remate y los equipos planificados junto con el pavimento y las estructuras, no después.",
+        title: "Césped artificial",
+        body: "Un césped sin agua colocado como parte del mismo trabajo, con la base preparada junto con el pavimento y las estructuras, no después.",
       },
       {
         title: "Cocinas exteriores",
@@ -167,20 +146,46 @@ const categories: Dictionary["categories"] = [
     short: "Interior",
     anchor: "indoor",
     blurb:
-      "Cocinas, baños, mejoras para toda la casa y ventanas y puertas de impacto, habitación por habitación, bajo un solo contrato.",
+      "Cocinas, baños, mejoras para toda la casa y puertas, habitación por habitación, bajo un solo contrato.",
   },
   {
     id: "outdoor",
     label: "Renovación exterior",
     short: "Exterior",
     anchor: "outdoor",
-    blurb: "Piscinas, césped artificial, cocinas exteriores, pérgolas y espacios exteriores completos.",
+    blurb: "Césped artificial, cocinas exteriores, pérgolas y espacios exteriores completos.",
   },
 ];
 
 const byCategory = (id: CategoryId) => services.filter((s) => s.category === id);
 
 export const es: Dictionary = {
+  /**
+   * Alt text by image path (Dec 2026). Every photograph on the site is
+   * licensed stock (see the CREDITS.json files), so each one describes what
+   * is in the picture and never calls it a Florida Green project.
+   * Background photographs behind text keep alt="" on purpose.
+   */
+  imageAlt: {
+    "/atmosphere/hero-luxury.webp": "Casa moderna blanca con ventanales de piso a techo y césped verde",
+    "/atmosphere/statement-luxury.webp": "Sala de doble altura con escalera de vidrio y lámpara colgante",
+    "/process/plan.webp": "Planos de obra con un lápiz y una regla de escala",
+    "/process/design.webp": "Muestras de piedra, azulejo y acabados una junto a otra",
+    "/process/build.webp": "Sala con paredes revestidas de madera, chimenea y candelabros",
+    "/showcase/about.webp": "Casa moderna de una planta con un gran césped y una terraza exterior",
+    "/showcase/kitchen.webp": "Isla de cocina con encimera de mármol, taburetes y estufa de gas",
+    "/showcase/bathroom.webp": "Bañera blanca exenta sobre piso de mármol junto a un ventanal",
+    "/showcase/remodeling.webp": "Sala con sofá seccional gris, estanterías empotradas y puertas corredizas de vidrio",
+    "/showcase/artificial-turf.webp": "Patio con césped artificial, pasos de piedra y sillas de exterior",
+    "/showcase/outdoor-living.webp": "Cocina exterior con encimera de piedra y placa de cocción bajo una pérgola",
+    "/showcase/windows-and-doors.webp": "Espacio abierto con piso de madera y puertas de vidrio de piso a techo",
+    "/atmosphere/hero-kitchen.webp": "Cocina blanca con isla de mármol en cascada, taburetes dorados y lámparas colgantes",
+    "/atmosphere/hero-bathroom.webp": "Baño de mármol con bañera exenta, espejo de marco dorado y mueble de madera",
+    "/atmosphere/hero-remodeling.webp": "Sala luminosa con techo abovedado, chimenea y piso de madera clara",
+    "/atmosphere/hero-artificial-turf.webp": "Franja de césped artificial entre losas de piedra y grava",
+    "/atmosphere/hero-outdoor-living.webp": "Terraza cubierta con cocina exterior y parrilla frente al patio",
+    "/atmosphere/hero-windows-and-doors.webp": "Casa moderna de dos plantas con grandes puertas corredizas de vidrio en ambos pisos",
+  } as Record<string, string>,
   licenseLabel: "Contratista General Certificado de la Florida",
   tagline: "Abra la puerta a la casa de sus sueños",
   license: "Licencia",
@@ -192,7 +197,7 @@ export const es: Dictionary = {
   faqs: [
     {
       q: "¿Qué servicios ofrece Florida Green Improvements?",
-      a: "Ofrecemos remodelación de cocinas, remodelación de baños, mejoras para toda la casa, renovación exterior (piscinas, césped artificial, cocinas exteriores y pérgolas) y ventanas y puertas de impacto certificadas contra huracanes.",
+      a: "Ofrecemos remodelación de cocinas, remodelación de baños, mejoras para toda la casa, renovación exterior (césped artificial, cocinas exteriores y pérgolas) e instalación de puertas.",
     },
     {
       q: "¿Sus contratistas tienen licencia y seguro?",
@@ -208,27 +213,23 @@ export const es: Dictionary = {
     },
     {
       q: "¿Ofrecen financiamiento?",
-      a: "Sí. Hay financiamiento disponible y opciones con $0 de entrada. Contáctenos y haremos que alguien le explique las opciones de financiamiento y le ayude a decidir cuál le conviene a su proyecto. La aprobación y las condiciones las establece el proveedor de financiamiento.",
+      a: "Sí. Hay financiamiento disponible a través de los bancos y programas de financiamiento con los que trabajamos, sujeto a la aprobación del prestamista. Pregúntenos durante la visita a su hogar.",
     },
     {
       q: "¿En qué áreas trabajan?",
-      a: `Trabajamos en los condados de Miami-Dade y Broward, incluidos ${BUSINESS.address.locality}, Miami y Aventura.`,
+      a: `Trabajamos en los condados de Miami-Dade, Broward y Palm Beach, incluidos ${BUSINESS.address.locality}, Miami y Aventura.`,
     },
     {
       q: "¿Sus productos son ecológicos?",
-      a: "Damos prioridad a la sostenibilidad y a la responsabilidad ambiental al seleccionar los productos. Los materiales que especificamos para las remodelaciones y nuestras ventanas y puertas de eficiencia energética se eligen para reducir el impacto ambiental y para durar.",
+      a: "Damos prioridad a la sostenibilidad y a la responsabilidad ambiental al seleccionar los productos. Los materiales que especificamos para las remodelaciones se eligen para reducir el impacto ambiental y para durar.",
     },
   ],
   financing: {
     eyebrow: "Financiamiento",
-    heading: "Financiamiento disponible. Opciones con $0 de entrada.",
+    heading: "Financiamiento disponible.",
     intro:
       "Para mantener, reparar o renovar su hogar, puede obtener un préstamo para mejoras del hogar. Hay varias opciones de financiamiento y vale la pena evaluar cada una con calma. Hable con nosotros y haremos que alguien le explique las opciones y encuentre el mejor enfoque para su proyecto.",
     cards: [
-      {
-        title: "Opciones con $0 de entrada",
-        body: "Atendemos todos los presupuestos, sin importar su tamaño, y ofrecemos nuestros servicios sin exigir un pago por adelantado.",
-      },
       {
         title: "Financiamiento flexible",
         body: "Financiamiento organizado en torno a su proyecto, para que el trabajo pueda empezar sin un esfuerzo inicial para el presupuesto de su hogar.",
@@ -239,7 +240,7 @@ export const es: Dictionary = {
       },
     ],
     disclaimer:
-      "El financiamiento y las opciones con $0 de entrada están sujetos a aprobación y a las condiciones del proveedor de financiamiento. Pregúntenos y le confirmaremos qué hay disponible para su proyecto.",
+      "El financiamiento está sujeto a la aprobación y a las condiciones del prestamista. Pregúntenos durante la visita a su hogar y le confirmaremos qué hay disponible para su proyecto.",
   },
   whyChooseUs: [
     {
@@ -256,46 +257,46 @@ export const es: Dictionary = {
     },
     {
       title: "Soluciones accesibles",
-      body: "Trabajamos con cualquier presupuesto, por pequeño que sea. Hay financiamiento disponible y ofrecemos nuestros servicios sin pago inicial.",
+      body: "Hay financiamiento disponible a través de los bancos y programas de financiamiento con los que trabajamos, sujeto a la aprobación del prestamista.",
     },
     {
       title: "Más valor para su casa",
-      body: "Las casas con cocinas actualizadas y elementos resistentes a impactos mantienen un valor de mercado más alto y encuentran comprador más rápido en el mercado de la Florida.",
+      body: "Las casas con cocinas y baños actualizados mantienen un valor de mercado más alto y encuentran comprador más rápido en el mercado de la Florida.",
     },
     {
       title: "Facturas de servicios más bajas",
-      body: "Las ventanas y puertas de impacto reducen la transferencia de calor, así el sistema trabaja menos para mantener la temperatura, y el ahorro continúa mucho después de la instalación.",
+      body: "El césped artificial no necesita riego, ni corte, ni abono, así el jardín deja de sumar a las facturas mensuales.",
     },
   ],
   meta: {
     ogLocale: "es_US",
-    title: `${BUSINESS.name} | Cocinas, exteriores y ventanas de impacto`,
+    title: `${BUSINESS.name} | Cocinas, baños y espacios exteriores`,
     description:
-      "Contratista general con licencia en Miami-Dade y Broward. Cocinas, baños, remodelaciones completas, piscinas, césped, espacios exteriores y ventanas y puertas de impacto contra huracanes. Calificación de 5.0 en 44 reseñas de Google. Licencia CGC1529180.",
+      "Contratista general con licencia en Miami-Dade, Broward y Palm Beach. Cocinas, baños, remodelaciones completas, césped, espacios exteriores y puertas. Calificación de 4.7 en 49 reseñas de Google. Licencia CGC1529180.",
     ogDescription:
-      "Contratista general con licencia en North Miami Beach. Calificación de 5.0 en 44 reseñas de Google. Licencia CGC1529180.",
+      "Contratista general con licencia en North Miami Beach. Calificación de 4.7 en 49 reseñas de Google. Licencia CGC1529180.",
     twitterDescription:
-      "Contratista general con licencia en North Miami Beach. Calificación de 5.0 en 44 reseñas de Google.",
+      "Contratista general con licencia en North Miami Beach. Calificación de 4.7 en 49 reseñas de Google.",
     ogAlt:
-      "Florida Green Improvements, contratista general con licencia en North Miami Beach, Florida. Licencia CGC1529180. Calificación de 5.0 en 44 reseñas de Google.",
+      "Florida Green Improvements, contratista general con licencia en North Miami Beach, Florida. Licencia CGC1529180. Calificación de 4.7 en 49 reseñas de Google.",
     catalogName: "Servicios de mejoras para el hogar",
     aboutTitle: "Nosotros: contratista general con licencia en North Miami Beach",
     aboutDescription:
-      "Florida Green Improvements es un contratista general con licencia (CGC1529180) en Miami-Dade y Broward, con calificación de 5.0 en 44 reseñas de Google. Un equipo, un permiso, un punto de contacto.",
+      "Florida Green Improvements es un contratista general con licencia (CGC1529180) en Miami-Dade, Broward y Palm Beach, con calificación de 4.7 en 49 reseñas de Google. Un equipo, un permiso, un punto de contacto.",
     contactTitle: "Contacto y estimados gratis",
     contactDescription:
-      "Solicite un estimado gratis a Florida Green Improvements. Contratista general con licencia en la Florida, CGC1529180, en Miami-Dade y Broward. Llame al (786) 238-1213.",
+      "Solicite un estimado gratis a Florida Green Improvements. Contratista general con licencia en la Florida, CGC1529180, en Miami-Dade, Broward y Palm Beach. Llame al (786) 238-1213.",
   },
   skipLink: "Saltar al contenido",
   home: {
     heroLede:
-      "Cocinas, remodelaciones completas y ventanas de impacto para hogares del sur de la Florida que tienen que sobrevivir la temporada y seguir luciendo así.",
+      "Cocinas, remodelaciones completas y espacios exteriores para hogares del sur de la Florida que tienen que sobrevivir la temporada y seguir luciendo así.",
     licensedInsured: "Con licencia y seguro",
-    area: "Miami-Dade y Broward",
+    area: "Miami-Dade, Broward y Palm Beach",
     aboutEyebrow: "Nosotros",
     aboutHeading: "Un solo contratista para todo el trabajo.",
     aboutBody:
-      "Florida Green Improvements es un contratista general con licencia que trabaja en remodelación de cocinas y baños, renovación exterior y ventanas y puertas de impacto contra huracanes. Un permiso, un calendario, un punto de contacto, desde el primer plano hasta la inspección final.",
+      "Florida Green Improvements es un contratista general con licencia que trabaja en remodelación de cocinas y baños, renovación exterior y puertas. Un permiso, un calendario, un punto de contacto, desde el primer plano hasta la inspección final.",
     aboutCta: "Conozca la empresa",
     servicesHeading: "Servicios",
     processHeading: "Cómo funciona",
@@ -321,11 +322,11 @@ export const es: Dictionary = {
   },
   about: {
     nav: "Nosotros",
-    eyebrow: "Desde 2016",
+    eyebrow: "Desde 2023",
     heading: "Hecho por gente que contesta el teléfono",
     whoWeAre: "Quiénes somos",
     lead: "Florida Green Improvements ofrece servicios de construcción y mejoras para el hogar de alta calidad a un precio accesible. Como equipo de expertos, entregamos un trabajo excepcional y usamos nuestro conocimiento y experiencia para transformar su hogar.",
-    body: "Somos un contratista general con licencia en la Florida, lo que significa que una sola empresa se hace cargo del permiso, el calendario y la responsabilidad de todo el trabajo: renovación interior completa, todo lo que está fuera de las paredes y ventanas y puertas de impacto contra huracanes. Usted no tiene que coordinar cinco oficios. Solo llama a un número.",
+    body: "Somos un contratista general con licencia en la Florida, lo que significa que una sola empresa se hace cargo del permiso, el calendario y la responsabilidad de todo el trabajo: renovación interior completa, todo lo que está fuera de las paredes y puertas. Usted no tiene que coordinar cinco oficios. Solo llama a un número.",
     onRecord: "Datos comprobables",
     trades: "Oficios bajo un solo contrato",
     ctaHeading: "¿Listo para transformar su espacio?",
@@ -349,12 +350,12 @@ export const es: Dictionary = {
   },
   footer: {
     blurb:
-      "Un contratista general con licencia en la Florida que trabaja en remodelación de cocinas y baños, renovación exterior y ventanas y puertas de impacto contra huracanes en Miami-Dade y Broward.",
+      "Un contratista general con licencia en la Florida que trabaja en remodelación de cocinas y baños, renovación exterior y puertas en Miami-Dade, Broward y Palm Beach.",
     services: "Servicios",
     contact: "Contacto",
     onInstagram: "Florida Green Improvements en Instagram",
     onFacebook: "Florida Green Improvements en Facebook",
-    financing: "Financiamiento y $0 de entrada",
+    financing: "Financiamiento",
     faq: "Preguntas frecuentes",
     siteBy: "Sitio por",
   },
@@ -375,7 +376,7 @@ export const es: Dictionary = {
   },
   financingUi: {
     heading: "Financiamiento disponible",
-    subheading: "Opciones con $0 de entrada",
+    subheading: "Pregúntenos en la visita",
     cta: "Vea sus opciones",
   },
   faqUi: {
@@ -444,13 +445,14 @@ export const es: Dictionary = {
         { label: "Cocina", service: "Kitchen" },
         { label: "Baño", service: "Bathroom" },
         { label: "Espacio exterior", service: "Outdoor Living Renovation" },
-        { label: "Ventanas y puertas de impacto", service: "Impact Windows & Doors" },
+        { label: "Puertas", service: "Doors" },
       ],
       cta: "Pida una cotización gratis",
       close: "Cerrar",
     },
     contact: {
-      showcase: ["Cocinas", "Baños", "Remodelación", "Piscinas", "Espacios exteriores"],
+      showcase: ["Cocinas", "Baños", "Remodelación", "Césped artificial", "Espacios exteriores"],
+      showcaseAlt: ["Isla de cocina con encimera de mármol, taburetes y estufa de gas", "Bañera blanca exenta sobre piso de mármol junto a un ventanal", "Sala con sofá seccional gris, estanterías empotradas y puertas corredizas de vidrio", "Patio con césped artificial, pasos de piedra y sillas de exterior", "Cocina exterior con encimera de piedra y placa de cocción bajo una pérgola"],
       offer: "Estimado gratis · Sin compromiso",
       heading: "Cuéntenos qué tiene en mente",
       body: "Iremos a ver el trabajo con calma y le daremos un precio en el que puede confiar.",
