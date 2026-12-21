@@ -11,7 +11,7 @@ import type { Dictionary } from "./en";
  * customer's own language; translating them would put words in their mouths.
  */
 
-type ServiceCopy = Pick<Service, "name" | "title" | "description" | "summary" | "intro" | "points" | "ctaName">;
+type ServiceCopy = Pick<Service, "name" | "heading" | "title" | "description" | "summary" | "intro" | "points" | "ctaName">;
 
 const SERVICE_COPY: Record<string, ServiceCopy> = {
   "windows-and-doors": {
@@ -39,12 +39,13 @@ const SERVICE_COPY: Record<string, ServiceCopy> = {
   },
   kitchen: {
     name: "Cocina",
-    title: "Remodelación de cocinas en North Miami Beach",
+    heading: "Remodelación de cocinas en el sur de la Florida",
+    title: "Remodelación de cocinas en el sur de la Florida",
     description:
-      "Renovación completa de cocinas, gestionada de principio a fin: permisos, diseño, materiales y construcción. Consulta de diseño sin costo adicional. Contratista con licencia CGC1529180.",
+      "Remodelación completa de cocinas, del diseño y los permisos a la inspección final, por un contratista general certificado. De Miami a West Palm Beach.",
     summary: "Gestionada de principio a fin, del permiso al último detalle.",
     intro:
-      "Nuestro equipo gestiona cada aspecto de la renovación de su cocina de principio a fin. Eso incluye obtener los permisos, asegurar la aprobación de la construcción y organizar los materiales antes de empezar el trabajo. Preparamos con usted un plan que se ajuste a sus necesidades y a su presupuesto.",
+      "Florida Green Improvements remodela cocinas para propietarios desde Miami hasta West Palm Beach. Llevamos el proyecto desde el diseño y los permisos hasta la inspección final. Somos un contratista general certificado de la Florida, licencia CGC1529180.",
     points: [
       {
         title: "Planificación",
@@ -113,12 +114,13 @@ const SERVICE_COPY: Record<string, ServiceCopy> = {
   },
   "outdoor-living": {
     name: "Renovación de espacios exteriores",
-    title: "Cocinas exteriores, pérgolas y espacios exteriores | Miami",
+    heading: "Cocinas exteriores en el sur de la Florida",
+    title: "Cocinas exteriores y pérgolas, sur de la Florida",
     description:
-      "Cocinas exteriores, pérgolas, césped artificial y renovación completa de espacios exteriores para hogares del sur de la Florida, por un contratista general con licencia. Estimados gratis, financiamiento disponible.",
+      "Cocinas exteriores, summer kitchens y pérgolas de Miami a West Palm Beach, en un solo contrato con un contratista general certificado de la Florida.",
     summary: "Cocinas exteriores, pérgolas, césped y renovación exterior completa.",
     intro:
-      "Una cocina exterior, una pérgola, el césped y el terreno entre ellos son un solo proyecto, no cuatro. Diseñamos y construimos todo el espacio exterior bajo un solo contrato, de modo que el pavimento, las estructuras, las instalaciones y los acabados se planifican juntos y los instala una sola cuadrilla.",
+      "Una cocina exterior, una pérgola y el pavimento que las rodea funcionan mejor cuando se planifican como un solo proyecto. Florida Green Improvements diseña y construye espacios exteriores para casas desde Miami hasta West Palm Beach con un solo contrato. Somos un contratista general certificado de la Florida, licencia CGC1529180.",
     points: [
       {
         title: "Césped artificial",
@@ -136,7 +138,7 @@ const SERVICE_COPY: Record<string, ServiceCopy> = {
   },
 };
 
-const services: Service[] = SERVICES.map((s) => ({ ...s, ctaName: undefined, ...SERVICE_COPY[s.slug] }));
+const services: Service[] = SERVICES.map((s) => ({ ...s, heading: undefined, ctaName: undefined, ...SERVICE_COPY[s.slug] }));
 const name = (slug: string) => SERVICE_COPY[slug].name;
 
 const categories: Dictionary["categories"] = [

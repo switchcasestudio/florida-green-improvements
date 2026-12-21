@@ -62,6 +62,8 @@ export type CategoryId = "indoor" | "outdoor";
 export type Service = {
   slug: string;
   name: string;
+  /** The <h1>, when it should say more than the nav label. Defaults to `name`. */
+  heading?: string;
   /** <title> — kept under 60 chars where possible. */
   title: string;
   /** meta description — 140-160 chars. NONE of these existed before. */
@@ -136,12 +138,13 @@ export const SERVICES: Service[] = [
   {
     slug: "kitchen",
     name: "Kitchen",
-    title: "Kitchen Remodeling in North Miami Beach",
+    heading: "Kitchen Remodeling in South Florida",
+    title: "Kitchen Remodeling in South Florida",
     description:
-      "Full kitchen renovation managed end to end — permits, design, materials and build. Design consultation at no additional cost. Licensed contractor CGC1529180.",
+      "Full kitchen remodels from design and permits to final inspection, by a Florida certified general contractor. Miami to West Palm Beach.",
     summary: "Managed end to end, from permit to punch list.",
     intro:
-      "Our team manages every aspect of your kitchen renovation from start to finish. That includes obtaining permits, securing construction approval and organizing materials before work begins. We build a plan with you that fits your needs and your budget.",
+      "Florida Green Improvements remodels kitchens for homeowners from Miami to West Palm Beach. We take the project from design through permits to the final inspection. We are a Florida certified general contractor, license CGC1529180.",
     points: [
       {
         title: "Plan",
@@ -275,12 +278,13 @@ export const SERVICES: Service[] = [
      */
     slug: "outdoor-living",
     name: "Outdoor Living Renovation",
-    title: "Outdoor Kitchens, Pergolas & Outdoor Living | Miami",
+    heading: "Outdoor Kitchens in South Florida",
+    title: "Outdoor Kitchens & Pergolas in South Florida",
     description:
-      "Outdoor kitchens, pergolas, artificial turf and full outdoor living renovation for South Florida homes, built by a licensed general contractor. Free estimates, financing available.",
+      "Outdoor kitchens, summer kitchens and pergolas from Miami to West Palm Beach, built under one contract by a Florida certified general contractor.",
     summary: "Outdoor kitchens, pergolas, turf and full outdoor renovation.",
     intro:
-      "An outdoor kitchen, a pergola, the lawn and the ground between them are one project, not four. We design and build the whole outdoor living space under a single contract, so the paving, the structures, the services and the finishes are planned together and installed by one crew.",
+      "An outdoor kitchen, a pergola and the paving around them work better when they are planned as one project. Florida Green Improvements designs and builds outdoor living spaces for homes from Miami to West Palm Beach under a single contract. We are a Florida certified general contractor, license CGC1529180.",
     points: [
       {
         title: "Artificial turf",
