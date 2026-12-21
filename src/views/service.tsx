@@ -87,7 +87,7 @@ export function ServicePage({ locale, slug }: { locale: Locale; slug: string }) 
               priority
               sizes="100vw"
               quality={74}
-              className="object-cover opacity-[1] [filter:saturate(1.04)_contrast(1.03)]"
+              className={`object-cover ${service.heroPosition ?? ""} opacity-[1] [filter:saturate(1.04)_contrast(1.03)]`}
             />
             <div className="hero-wash-compact hero-wash-light" />
             <div className="absolute inset-0 bg-[radial-gradient(100%_75%_at_82%_18%,rgba(39,107,74,.13),transparent_66%)] mix-blend-multiply" />

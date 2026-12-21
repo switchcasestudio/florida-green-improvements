@@ -63,33 +63,35 @@ const SERVICE_COPY: Record<string, ServiceCopy> = {
   },
   bathroom: {
     name: "Baño",
-    title: "Renovación de baños en Miami-Dade, Broward y Palm Beach",
+    heading: "Remodelación de baños en el sur de la Florida",
+    title: "Remodelación de baños en el sur de la Florida",
     description:
-      "Renovación completa de baños: accesorios, distribución, azulejos y plomería. Consulta gratis y financiamiento disponible. Contratista general con licencia CGC1529180.",
+      "Remodelación completa de baños, del diseño y los permisos a la inspección final, por un contratista general certificado. De Miami a West Palm Beach.",
     summary: "Accesorios, distribución, azulejos y plomería en un solo proyecto.",
     intro:
-      "Si está pensando en renovar su baño, vale la pena planificarlo con cuidado. Desde elegir los accesorios adecuados hasta crear una distribución funcional, hay mucho que considerar. Ya sea que quiera actualizar un baño existente o empezar desde cero, nuestro equipo puede ayudarle a diseñar un espacio que se adapte a la forma en que realmente lo usa.",
+      "Florida Green Improvements remodela baños para propietarios desde Miami hasta West Palm Beach, desde un baño de visitas hasta un baño principal completo. Llevamos el proyecto desde el diseño y los permisos hasta la inspección final. Somos un contratista general certificado de la Florida, licencia CGC1529180.",
     points: [
-      { title: "Distribución", body: "Un plano funcional pensado para el espacio que usted tiene, no una plantilla colocada encima." },
+      { title: "Distribución", body: "Un plano funcional pensado para el espacio que usted tiene." },
       { title: "Accesorios y acabados", body: "Una selección guiada por su presupuesto y por lo que resiste la humedad del sur de la Florida." },
       { title: "Todos los oficios juntos", body: "Azulejos, plomería y acabados coordinados bajo un solo contrato." },
     ],
   },
   remodeling: {
     name: "Mejoras para el hogar",
-    title: "Mejoras para el hogar y remodelación interior en Miami",
+    heading: "Remodelación de casas en el sur de la Florida",
+    title: "Remodelación de casas en el sur de la Florida",
     description:
-      "Renovación interior completa de cocinas, baños y áreas de estar, por un contratista general con licencia en la Florida. Calificación de 4.7 en 49 reseñas de Google.",
+      "Remodelación de casas de Miami a West Palm Beach: planificación, permisos y obra con un contratista general certificado de la Florida.",
     summary: "Renovación interior de toda la casa bajo un solo contrato.",
     intro:
-      "Nuestro trabajo de renovación interior abarca desde la remodelación de cocinas y baños hasta el rediseño de las áreas de estar. Nos enfocamos en la calidad de la obra y de los acabados: interiores que funcionan como usted vive y que conservan su calidad años después de terminar el trabajo.",
+      "Florida Green Improvements remodela casas desde Miami hasta West Palm Beach, desde varios cuartos a la vez hasta la casa entera. Planificamos el trabajo, gestionamos los permisos y hacemos la obra con un solo contrato. Somos un contratista general certificado de la Florida, licencia CGC1529180.",
     points: [
       {
         title: "Cocinas y baños",
-        body: "Renovar la cocina y el baño puede aumentar considerablemente el valor de su casa. Por todo el tiempo que se pasa en estos espacios, mejorar su organización y eficiencia se aprovecha por partida doble.",
+        body: "Estos espacios concentran la mayor parte de la plomería y la electricidad de una casa. En una remodelación más grande, los planificamos junto con todo lo que los rodea.",
       },
       { title: "Áreas de estar", body: "Reconfiguración, acabados y muebles empotrados diseñados en torno a la estructura existente." },
-      { title: "Un solo contratista", body: "Un único contratista general con licencia a cargo del permiso, el calendario y la responsabilidad." },
+      { title: "Un solo contratista", body: "Un único contratista general con licencia a cargo de los permisos, el calendario y la responsabilidad." },
     ],
   },
   "artificial-turf": {
@@ -274,17 +276,17 @@ export const es: Dictionary = {
     ogLocale: "es_US",
     title: `${BUSINESS.name} | Cocinas, baños y espacios exteriores`,
     description:
-      "Contratista general con licencia en Miami-Dade, Broward y Palm Beach. Cocinas, baños, remodelaciones completas, césped, espacios exteriores y puertas. Calificación de 4.7 en 49 reseñas de Google. Licencia CGC1529180.",
+      "Contratista general con licencia en Miami-Dade, Broward y Palm Beach. Cocinas, baños, remodelaciones completas, césped, espacios exteriores y puertas. Calificación de 4.6 en 50 reseñas de Google. Licencia CGC1529180.",
     ogDescription:
-      "Contratista general con licencia en North Miami Beach. Calificación de 4.7 en 49 reseñas de Google. Licencia CGC1529180.",
+      "Contratista general con licencia en North Miami Beach. Calificación de 4.6 en 50 reseñas de Google. Licencia CGC1529180.",
     twitterDescription:
-      "Contratista general con licencia en North Miami Beach. Calificación de 4.7 en 49 reseñas de Google.",
+      "Contratista general con licencia en North Miami Beach. Calificación de 4.6 en 50 reseñas de Google.",
     ogAlt:
-      "Florida Green Improvements, contratista general con licencia en North Miami Beach, Florida. Licencia CGC1529180. Calificación de 4.7 en 49 reseñas de Google.",
+      "Florida Green Improvements, contratista general con licencia en North Miami Beach, Florida. Licencia CGC1529180. Calificación de 4.6 en 50 reseñas de Google.",
     catalogName: "Servicios de mejoras para el hogar",
     aboutTitle: "Nosotros: contratista general con licencia en North Miami Beach",
     aboutDescription:
-      "Florida Green Improvements es un contratista general con licencia (CGC1529180) en Miami-Dade, Broward y Palm Beach, con calificación de 4.7 en 49 reseñas de Google. Un equipo, un permiso, un punto de contacto.",
+      "Florida Green Improvements es un contratista general con licencia (CGC1529180) en Miami-Dade, Broward y Palm Beach, con calificación de 4.6 en 50 reseñas de Google. Un equipo, un permiso, un punto de contacto.",
     contactTitle: "Contacto y estimados gratis",
     contactDescription:
       "Solicite un estimado gratis a Florida Green Improvements. Contratista general con licencia en la Florida, CGC1529180, en Miami-Dade, Broward y Palm Beach. Llame al (786) 238-1213.",

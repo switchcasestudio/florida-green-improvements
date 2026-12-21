@@ -4,7 +4,8 @@ import type { Guide, LongForm } from "./types";
  * Sources read December 21, 2026: Florida Statutes 553.73, 553.79, 553.792,
  * 713.02, 713.13, 713.135, 489.103, 489.105 and 489.113; Florida Building
  * Commission workplan; Miami-Dade 9th Edition notice and homeowner permit page;
- * City of West Palm Beach permit FAQ; City of Miami residential permit guide.
+ * City of West Palm Beach permit FAQ; City of Miami residential permit guide;
+ * FEMA guidance on substantial improvement (NFIP).
  * Nothing here states a price, a timeline or a warranty for the company.
  */
 export const serviceLongForm: Record<string, LongForm> = {
@@ -45,7 +46,7 @@ export const serviceLongForm: Record<string, LongForm> = {
         blocks: [
           { p: "Florida law requires a permit to alter or repair a building unless the work is exempt. Moving plumbing, adding circuits or changing walls is alteration work, so plan on a permit and inspections. Your building department decides what each job requires." },
           { p: "On contracts over $2,500, Florida law also calls for a Notice of Commencement, a short form recorded with the county clerk before work begins." },
-          { p: "We handle the permits and schedule the inspections as part of the job. Plumbing and electrical work is done by licensed contractors in those trades, as Florida law requires. Our [guide to remodeling permits](/guides/remodeling-permits) covers the details by county." },
+          { p: "We handle the permits and schedule the inspections as part of the job. Plumbing and electrical work is done by licensed contractors in those trades, as Florida law requires. Our [guide to remodeling permits](/guides/remodeling-permits) explains the rules and lists the building department for each area." },
         ],
       },
       {
@@ -97,7 +98,230 @@ export const serviceLongForm: Record<string, LongForm> = {
       { q: "Do you remodel kitchens in condos?", a: "No. We do not take on condo projects." },
       {
         q: "How do I check your license?",
-        a: "Search license CGC1529180 on [myfloridalicense.com](https://www.myfloridalicense.com/wl11.asp?mode=0), the Florida Department of Business and Professional Regulation site. It shows the license type and status.",
+        a: "Search license CGC1529180 on [myfloridalicense.com](https://www.myfloridalicense.com/portalsearches/VerifyLicensee), the Florida Department of Business and Professional Regulation site. It shows the license type and status.",
+      },
+    ],
+  },
+  bathroom: {
+    sections: [
+      {
+        id: "included",
+        heading: "What a full bathroom remodel includes",
+        blocks: [
+          { p: "A full remodel takes the room down to the studs, or to the slab where needed, and rebuilds it. Depending on the room, the scope can include:" },
+          {
+            ul: [
+              "**Demolition** of the tub, shower, vanity, tile and fixtures.",
+              "**Plumbing:** new supply lines and valves, a relocated drain, and the rough-in for a new shower, a freestanding tub or a double vanity.",
+              "**Waterproofing** of the shower walls and floor before the tile goes on.",
+              "**Electrical:** lighting, outlets, the exhaust fan, and a heated floor or a lighted mirror if you want one.",
+              "**Tile, vanity, countertop, toilet, glass enclosure and accessories.**",
+              "**Drywall, paint and trim.**",
+            ],
+          },
+          { p: "Before you sign, check that the written scope says what is included and what is not." },
+        ],
+      },
+      {
+        id: "primary",
+        heading: "Primary bathroom remodels",
+        blocks: [
+          { p: "A primary bathroom is usually the larger job: two sinks, a walk-in shower, sometimes a freestanding tub, more storage and better light. These are the choices that change the budget the most:" },
+          { p: "**Tub, shower or both.** If you never use the tub, a larger walk-in shower can take its place. If you plan to sell, ask your real estate agent whether buyers in your area expect at least one tub in the house." },
+          { p: "**Moving fixtures.** Moving a toilet or a shower drain on a concrete slab means cutting into the floor to reroute the line. Keeping fixtures where they are avoids that cost." },
+          { p: "**A shower without a curb.** It has no step at the entry, which makes it easier to use as you get older. The floor has to be recessed or sloped so the water stays inside, and that is decided in the design." },
+          { p: "**Storage and light.** A larger vanity, a niche in the shower wall, a linen cabinet and good lighting at the mirror make a difference every day." },
+        ],
+      },
+      {
+        id: "decisions",
+        heading: "Decisions to make before demolition",
+        blocks: [
+          { p: "**Fixtures.** The shower valve and the drain go inside the wall and the floor before any tile. Choose the fixtures before the rough plumbing starts." },
+          { p: "**Vanity.** Its size and the position of the sinks set where the plumbing comes out of the wall." },
+          { p: "**Tile.** Ask for the lead time when you choose it, and order enough to cover cuts and a few spare pieces." },
+        ],
+      },
+      {
+        id: "humidity",
+        heading: "Waterproofing and ventilation",
+        blocks: [
+          { p: "South Florida humidity is hard on bathrooms, and two parts of the job matter most for how the room holds up." },
+          { p: "**Waterproofing under the tile.** Tile and grout are not waterproof by themselves. A membrane behind and under them keeps water out of the walls and the floor. You will not see it once the tile is up, so ask any contractor how they waterproof the shower and whether you can look at it before it is covered." },
+          { p: "**Ventilation.** An exhaust fan sized for the room and vented to the outside removes the moisture that feeds mold on ceilings and grout." },
+        ],
+      },
+      {
+        id: "permits",
+        heading: "Permits for a bathroom remodel",
+        blocks: [
+          { p: "Florida law requires a permit to alter or repair a building unless the work is exempt. Rerouting drains, adding circuits or changing walls is alteration work, so plan on a permit and inspections. Your building department decides what each job requires." },
+          { p: "We handle the permits and schedule the inspections as part of the job. Plumbing and electrical work is done by licensed contractors in those trades, as Florida law requires. Our [guide to remodeling permits](/guides/remodeling-permits) explains the rules and lists the building department for each area." },
+        ],
+      },
+      {
+        id: "during",
+        heading: "What happens in your home during the work",
+        blocks: [
+          { p: "**If it is your only full bathroom,** plan where you will shower while the work lasts." },
+          { p: "**Water shutoffs.** Some steps mean shutting off the water to part or all of the house for a few hours. Ask to be told in advance." },
+          { p: "**A typical sequence** runs like this: protection and demolition, rough plumbing and electrical, inspection, drywall and waterproofing, tile, vanity and fixtures, glass, then the final inspection." },
+        ],
+      },
+      {
+        id: "problems",
+        heading: "What can go wrong, and how to plan for it",
+        blocks: [
+          { p: "**Hidden water damage.** A slow leak behind a shower wall or under a toilet can rot framing for years without showing. It is usually found during demolition. Keep part of your budget in reserve, and agree in writing on how extra work is priced and approved." },
+          { p: "**Old drain lines.** In an older house the drain under the bathroom may be original. If it is damaged, replace it while the floor is open." },
+          { p: "**Late materials.** Tile on backorder or the wrong shower glass can stop the job. Confirm orders and delivery dates before demolition." },
+        ],
+      },
+      {
+        id: "kitchen-and-bath",
+        heading: "Kitchen and bath remodeling in one project",
+        blocks: [
+          { p: "A bathroom and the kitchen can go into the same project, with the plumbing and electrical work planned together. See [kitchen remodeling](/services/kitchen) or, if the project reaches further into the house, [home remodeling](/services/remodeling)." },
+        ],
+      },
+      {
+        id: "cost",
+        heading: "What a bathroom remodel costs",
+        blocks: [
+          { p: "Cost depends on the size of the room, whether fixtures move, the tile, the vanity and the glass. A primary bathroom with a new layout usually costs more than a guest bathroom rebuilt in place. We give you a number after we see the room. [Tell us about your bathroom](/contact), what bothers you about it today and what you want instead." },
+        ],
+      },
+    ],
+    faqHeading: "Bathroom remodeling questions",
+    faqs: [
+      {
+        q: "Do I need a permit to remodel a bathroom in Florida?",
+        a: "In most cases, yes. Florida law requires a permit to alter or repair a building unless the work is exempt, and rerouting drains, adding circuits or changing walls are alterations. Your building department decides what your job requires.",
+      },
+      {
+        q: "Can you replace my tub with a walk-in shower?",
+        a: "Yes. The drain often has to move, the floor is rebuilt so the shower drains properly, and the waterproofing is done new along with it.",
+      },
+      {
+        q: "How long will I be without the bathroom?",
+        a: "It depends on the size of the room, on whether fixtures move and on how long the materials take to arrive. Choosing fixtures and tile before demolition shortens it. Ask for a written schedule before work starts.",
+      },
+      {
+        q: "Can my house have a shower without a curb?",
+        a: "Usually, if it is planned in the design. The shower floor has to sit lower or slope toward the drain, and on a concrete slab that means cutting and reshaping part of it.",
+      },
+      {
+        q: "Do you remodel bathrooms in condos?",
+        a: "No. We do not take on condo projects.",
+      },
+      {
+        q: "How do I check your license?",
+        a: "Search license CGC1529180 on [myfloridalicense.com](https://www.myfloridalicense.com/portalsearches/VerifyLicensee), the Florida Department of Business and Professional Regulation site. It shows the license type and status.",
+      },
+    ],
+  },
+  remodeling: {
+    sections: [
+      {
+        id: "included",
+        heading: "What a whole house remodel can include",
+        blocks: [
+          { p: "A whole house remodel is several projects run as one. Depending on the house and your plans, the scope can include:" },
+          {
+            ul: [
+              "**Kitchen and bathrooms.** See [kitchen remodeling](/services/kitchen) and [bathroom remodeling](/services/bathroom) for what each one involves.",
+              "**Layout changes:** removing or moving interior walls, opening the kitchen to the living area, or turning two small rooms into one.",
+              "**Flooring** through the house, so the rooms match.",
+              "**Plumbing and electrical updates** while walls and floors are open.",
+              "**Interior doors, trim, closets and built-ins.**",
+              "**Drywall, ceilings and paint.**",
+            ],
+          },
+          { p: "Before you sign, check that the written scope says, room by room, what is included and what is not." },
+        ],
+      },
+      {
+        id: "all-at-once",
+        heading: "Whole house or room by room",
+        blocks: [
+          { p: "**All at once** costs more up front. In return, demolition, protection and cleanup happen once, plumbing and electrical can be planned for the whole house, and you go through one construction period." },
+          { p: "**Room by room** makes sense when the budget comes in stages, when you cannot leave the house, or when only part of it needs work. Have the full scope planned first, so a later phase does not tear out what an earlier one built." },
+          { p: "Ask for a price on both routes before you decide." },
+        ],
+      },
+      {
+        id: "planning",
+        heading: "How a whole house remodel is planned",
+        blocks: [
+          { p: "**Existing conditions.** The age and state of the plumbing and electrical, signs of past water damage and which walls carry load shape both the scope and the budget. They come before the design." },
+          { p: "**Scope and design.** Layout, finishes and fixtures are decided room by room and written down. The more that is settled before construction, the fewer changes later." },
+          { p: "**Drawings and permits.** Removing a load-bearing wall may require drawings signed by an architect or an engineer. Your building department decides what your project needs." },
+          { p: "**Construction in sequence.** Demolition, rough plumbing and electrical, inspections, drywall, then finishes room by room, ending with the final inspections." },
+        ],
+      },
+      {
+        id: "living-in",
+        heading: "Living in the house during the remodel",
+        blocks: [
+          { p: "Some homeowners move out for the whole project. Others stay, with the work split so there is always a working bathroom and a place to cook. Staying usually adds time, because crews work around the rooms in use and protection is set up more than once. Settle it before the schedule is set." },
+        ],
+      },
+      {
+        id: "permits",
+        heading: "Permits and the 50 percent flood rule",
+        blocks: [
+          { p: "Florida law requires a permit to alter or repair a building unless the work is exempt, and a whole house remodel normally involves several permits and inspections. On contracts over $2,500, the law also calls for a Notice of Commencement, recorded with the county clerk before work begins." },
+          { p: "We handle the permits and schedule the inspections as part of the job. Plumbing and electrical work is done by licensed contractors in those trades, as Florida law requires. Our [guide to remodeling permits](/guides/remodeling-permits) explains the rules and lists the building department for each area." },
+          { p: "**If your home is in a FEMA flood hazard area,** there is one more rule to know before you set the scope. When improvements cost 50 percent or more of the market value of the building, without the land, they count as a substantial improvement, and the house has to be brought up to current floodplain requirements. That can mean elevating it. Your community makes the determination, and some use a lower limit or add up several years of work. Find out your flood zone before you settle on a large scope." },
+        ],
+      },
+      {
+        id: "problems",
+        heading: "What can go wrong, and how to plan for it",
+        blocks: [
+          { p: "**Hidden conditions.** Opening walls and floors in an older house can expose water damage, termite damage or outdated wiring. Keep part of your budget in reserve, and agree in writing on how extra work is priced and approved." },
+          { p: "**Changes during construction.** Even a small change can mean redoing finished work. Choose finishes before demolition." },
+          { p: "**Too many decisions at once.** Ask for a list of decisions with dates for tile, fixtures, cabinets and paint, so the job does not stop while you choose." },
+        ],
+      },
+      {
+        id: "contractor",
+        heading: "How to choose a contractor for a project this size",
+        blocks: [
+          { p: "**License.** It should be active on [myfloridalicense.com](https://www.myfloridalicense.com/portalsearches/VerifyLicensee), and the company on your contract should appear on it, as the licensee or as its business name (DBA). Ours is CGC1529180." },
+          { p: "**Insurance.** Ask for certificates of liability insurance and workers' compensation." },
+          { p: "**Communication.** Ask who will run the job day to day and how often you will hear from them." },
+        ],
+      },
+      {
+        id: "cost",
+        heading: "What a whole house remodel costs",
+        blocks: [
+          { p: "Cost depends on the size of the house, how much of it changes, what is behind the walls and the finishes you choose. We give you a number after we walk through the house. [Tell us which rooms you want to change](/contact) and whether you plan to live there during the work." },
+        ],
+      },
+    ],
+    faqHeading: "Home remodeling questions",
+    faqs: [
+      {
+        q: "Is it cheaper to remodel the whole house at once?",
+        a: "It can be. Demolition, protection and cleanup happen once, and plumbing and electrical are planned together. The upfront cost is higher, so ask for a price on both routes.",
+      },
+      {
+        q: "Can I live in the house during a whole house remodel?",
+        a: "Sometimes. The work has to be split so part of the house stays usable, which usually adds time. If the kitchen and every bathroom are being remodeled, moving out is often simpler.",
+      },
+      {
+        q: "What is the 50 percent rule?",
+        a: "It applies to homes in a FEMA flood hazard area. If improvements cost 50 percent or more of the building's market value, the house has to meet current floodplain requirements, which can mean elevating it. Your community makes the determination and may use a stricter limit.",
+      },
+      {
+        q: "Do I need an architect?",
+        a: "It depends on the work. Removing a load-bearing wall may require drawings signed by an architect or an engineer. Your building department decides what your permit application needs.",
+      },
+      {
+        q: "Do you remodel condos?",
+        a: "No. We do not take on condo projects.",
       },
     ],
   },
@@ -124,7 +348,7 @@ export const serviceLongForm: Record<string, LongForm> = {
         heading: "What you decide",
         blocks: [
           { p: "**Location.** Close enough to the indoor kitchen to carry food back and forth, and placed so smoke does not blow into the house or across the dining area." },
-          { p: "**Cover.** An open kitchen, one under a pergola, or one under a solid roof. Shade changes how often you will use it in summer and how much sun and rain reach the counters and appliances." },
+          { p: "**Cover.** An open kitchen, one under a pergola, or one on a patio that already has a roof. Shade changes how often you will use it in summer and how much sun and rain reach the counters and appliances." },
           { p: "**Materials.** Counters and cabinet faces outside take direct sun, heavy rain and, near the coast, salt air. Ask what upkeep each option needs before you choose." },
           { p: "**Appliances.** Choose them early. Their sizes set the dimensions of the counter, and their power and gas needs set the connections." },
         ],
@@ -179,7 +403,7 @@ export const serviceLongForm: Record<string, LongForm> = {
         id: "cost",
         heading: "What an outdoor kitchen costs",
         blocks: [
-          { p: "The cost depends on the size of the space, the appliances, the structures and how much underground work the site needs. [Send us your project](/contact) with photos of the yard and a rough idea of what you want to build. That is enough to start." },
+          { p: "The cost depends on the size of the space, the appliances, the structures and how much underground work the site needs. [Tell us about your project](/contact): the size of the yard and a rough idea of what you want to build." },
         ],
       },
     ],
@@ -225,13 +449,13 @@ export const permitsGuide: Guide = {
       heading: "Why permits matter on a remodel",
       blocks: [
         { p: "Florida law makes it unlawful to construct, alter, repair or demolish a building without first obtaining a permit, unless the work is exempt (section 553.79, Florida Statutes). The permit is how the building department checks that the work meets the Florida Building Code." },
-        { p: "**A new edition of the code takes effect on December 31, 2026.** The edition in effect on the day you apply governs the work for the life of the permit (section 553.73). Applications submitted on or after December 31, 2026 follow the 9th Edition (2026). Earlier applications follow the 8th Edition (2023)." },
+        { p: "**The date you apply decides which code applies.** The edition in effect that day governs the work for the life of the permit (section 553.73). Applications submitted on or after December 31, 2026 follow the 9th Edition (2026). Earlier applications follow the 8th Edition (2023)." },
         { p: "For you, a permit does three practical things:" },
         {
           ul: [
             "An inspector looks at the work before drywall, tile or stucco covers it.",
             "The finished work is on public record, which matters when you sell, refinance or file an insurance claim.",
-            "You avoid penalties. West Palm Beach, for example, charges four times the regular permit fee to permit work that was done without one.",
+            "You avoid penalties. West Palm Beach, for example, charges a penalty fee of four times the regular permit fee for work that was done without one.",
           ],
         },
       ],
@@ -284,6 +508,7 @@ export const permitsGuide: Guide = {
         { p: "What to know about the form (section 713.13):" },
         {
           ul: [
+            "You, the owner, have to sign it. No one else can sign for you.",
             "It is recorded before work starts, and a copy is posted at the job site.",
             "It expires one year after recording unless the form gives a different date.",
             "It has no effect if work does not start within 90 days of recording.",
@@ -316,7 +541,7 @@ export const permitsGuide: Guide = {
       id: "license",
       heading: "How to check a contractor's license",
       blocks: [
-        { p: "Florida licenses contractors through the Department of Business and Professional Regulation (DBPR). You can search any license by name or number at [myfloridalicense.com](https://www.myfloridalicense.com/wl11.asp?mode=0). Two terms help you read the result:" },
+        { p: "Florida licenses contractors through the Department of Business and Professional Regulation (DBPR). You can search any license by name or number at [myfloridalicense.com](https://www.myfloridalicense.com/portalsearches/VerifyLicensee). Two terms help you read the result:" },
         {
           ul: [
             "A **certified** contractor can work in any city or county in Florida. A **registered** contractor can work only in the local areas where they registered (section 489.105).",

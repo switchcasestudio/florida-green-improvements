@@ -39,7 +39,7 @@ export const serviceLongForm: Record<string, LongForm> = {
         blocks: [
           { p: "La ley de la Florida exige un permiso para modificar o reparar un edificio, salvo que el trabajo esté exento. Mover plomería, añadir circuitos o cambiar paredes son modificaciones, así que cuente con un permiso e inspecciones. El departamento de construcción de su zona decide qué exige cada trabajo." },
           { p: "En contratos de más de $2,500, la ley de la Florida también pide un Notice of Commencement (aviso de inicio de obra), un formulario corto que se registra en la oficina del secretario del condado antes de empezar." },
-          { p: "Nosotros gestionamos los permisos y programamos las inspecciones como parte del trabajo. La plomería y la electricidad las hacen contratistas con licencia en esos oficios, como exige la ley de la Florida. Nuestra [guía de permisos de remodelación](/guides/remodeling-permits) explica los detalles por condado." },
+          { p: "Nosotros gestionamos los permisos y programamos las inspecciones como parte del trabajo. La plomería y la electricidad las hacen contratistas con licencia en esos oficios, como exige la ley de la Florida. Nuestra [guía de permisos de remodelación](/guides/remodeling-permits) explica las reglas e indica el departamento de construcción de cada zona." },
         ],
       },
       {
@@ -54,7 +54,7 @@ export const serviceLongForm: Record<string, LongForm> = {
         id: "problems",
         heading: "Qué puede salir mal y cómo prepararse",
         blocks: [
-          { p: "**Daños ocultos.** El daño por agua bajo el fregadero o detrás del lavaplatos, las termitas y el cableado antiguo suelen aparecer después de la demolición. Reserve una parte del presupuesto y acuerde por escrito cómo se cotiza y se aprueba el trabajo adicional." },
+          { p: "**Daños ocultos.** El daño por agua bajo el fregadero o detrás del lavaplatos, las termitas y el cableado antiguo normalmente solo se descubren al demoler. Reserve una parte del presupuesto y acuerde por escrito cómo se cotiza y se aprueba el trabajo adicional." },
           { p: "**Materiales que llegan tarde.** Un gabinete que falta o un electrodoméstico sin existencias puede parar la obra. Confirme pedidos y fechas de entrega antes de la demolición." },
           { p: "**Una inspección que no pasa.** Hay que corregir el trabajo e inspeccionarlo otra vez, y eso retrasa a todos los oficios que vienen después." },
         ],
@@ -91,7 +91,230 @@ export const serviceLongForm: Record<string, LongForm> = {
       { q: "¿Remodelan cocinas en condominios?", a: "No. No hacemos proyectos en condominios." },
       {
         q: "¿Cómo compruebo su licencia?",
-        a: "Busque la licencia CGC1529180 en [myfloridalicense.com](https://www.myfloridalicense.com/wl11.asp?mode=0), el sitio del Departamento de Regulación Comercial y Profesional de la Florida. Muestra el tipo de licencia y su estado.",
+        a: "Busque la licencia CGC1529180 en [myfloridalicense.com](https://www.myfloridalicense.com/portalsearches/VerifyLicensee), el sitio del Departamento de Regulación Comercial y Profesional de la Florida. Muestra el tipo de licencia y su estado.",
+      },
+    ],
+  },
+  bathroom: {
+    sections: [
+      {
+        id: "included",
+        heading: "Qué incluye la remodelación completa de un baño",
+        blocks: [
+          { p: "En una remodelación completa, el baño se desmonta hasta la estructura de las paredes, o hasta la losa si hace falta, y se construye de nuevo. Según el espacio, el trabajo puede incluir:" },
+          {
+            ul: [
+              "**Demolición** de la bañera, la ducha, el mueble de lavabo, los azulejos y los accesorios.",
+              "**Plomería:** tuberías y válvulas nuevas, la reubicación del desagüe y las conexiones para una ducha nueva, una bañera independiente o un lavabo doble.",
+              "**Impermeabilización** de las paredes y el piso de la ducha antes de poner los azulejos.",
+              "**Electricidad:** iluminación, tomas, el extractor y, si los quiere, piso con calefacción o espejo con luz.",
+              "**Azulejos, mueble de lavabo, encimera, inodoro, mampara de vidrio y accesorios.**",
+              "**Drywall, pintura y molduras.**",
+            ],
+          },
+          { p: "Antes de firmar, revise que el alcance por escrito diga qué está incluido y qué no." },
+        ],
+      },
+      {
+        id: "primary",
+        heading: "Remodelación del baño principal",
+        blocks: [
+          { p: "El baño principal suele ser el trabajo más grande: dos lavabos, una ducha amplia sin bañera (walk-in shower), a veces una bañera independiente, más almacenamiento y mejor luz. Estas son las decisiones que más cambian el presupuesto:" },
+          { p: "**Bañera, ducha o las dos.** Si nunca usa la bañera, una ducha amplia puede ocupar su lugar. Si piensa vender, pregunte a su agente inmobiliario si los compradores de su zona esperan al menos una bañera en la casa." },
+          { p: "**Mover sanitarios.** En una losa de concreto, mover un inodoro o el desagüe de la ducha obliga a cortar el piso para cambiar el recorrido de la tubería. Dejarlos donde están evita ese costo." },
+          { p: "**Una ducha sin escalón.** Se entra a nivel del piso y es más cómoda con los años. El piso tiene que ir rebajado o con pendiente para que el agua no salga, y eso se decide en el diseño." },
+          { p: "**Almacenamiento y luz.** Un mueble más grande, un nicho en la pared de la ducha, un armario para toallas y buena luz en el espejo se notan todos los días." },
+        ],
+      },
+      {
+        id: "decisions",
+        heading: "Decisiones que conviene tomar antes de la demolición",
+        blocks: [
+          { p: "**Grifería y accesorios.** La válvula de la ducha y el desagüe van dentro de la pared y del piso, antes que los azulejos. Elija la grifería antes de que empiece la plomería." },
+          { p: "**Mueble de lavabo.** Su tamaño y la posición de los lavabos definen por dónde sale la plomería de la pared." },
+          { p: "**Azulejos.** Pregunte cuánto tardan en llegar cuando los elija, y pida suficientes para los cortes y algunas piezas de repuesto." },
+        ],
+      },
+      {
+        id: "humidity",
+        heading: "Impermeabilización y ventilación",
+        blocks: [
+          { p: "La humedad del sur de la Florida castiga los baños, y hay dos partes del trabajo que más influyen en cómo se conserva el espacio." },
+          { p: "**Impermeabilización bajo los azulejos.** Los azulejos y la lechada no son impermeables por sí solos. Una membrana detrás y debajo de ellos evita que el agua llegue a las paredes y al piso. Cuando los azulejos están puestos ya no se ve, así que pregunte a cualquier contratista cómo impermeabiliza la ducha y si puede verla antes de que la tape." },
+          { p: "**Ventilación.** Un extractor del tamaño adecuado y con salida al exterior saca la humedad que alimenta el moho en techos y juntas." },
+        ],
+      },
+      {
+        id: "permits",
+        heading: "Permisos para remodelar un baño",
+        blocks: [
+          { p: "La ley de la Florida exige un permiso para modificar o reparar un edificio, salvo que el trabajo esté exento. Mover desagües, añadir circuitos o cambiar paredes son modificaciones, así que cuente con un permiso e inspecciones. El departamento de construcción de su zona decide qué exige cada trabajo." },
+          { p: "Nosotros gestionamos los permisos y programamos las inspecciones como parte del trabajo. La plomería y la electricidad las hacen contratistas con licencia en esos oficios, como exige la ley de la Florida. Nuestra [guía de permisos de remodelación](/guides/remodeling-permits) explica las reglas e indica el departamento de construcción de cada zona." },
+        ],
+      },
+      {
+        id: "during",
+        heading: "Qué pasa en su casa durante la obra",
+        blocks: [
+          { p: "**Si es su único baño completo,** piense dónde se duchará mientras dure el trabajo." },
+          { p: "**Cortes de agua.** En algunos pasos hay que cerrar el agua de una parte o de toda la casa durante unas horas. Pida que le avisen con tiempo." },
+          { p: "**El orden habitual** es este: protección y demolición, plomería y electricidad dentro de las paredes, inspección, drywall e impermeabilización, azulejos, mueble y accesorios, vidrio y la inspección final." },
+        ],
+      },
+      {
+        id: "problems",
+        heading: "Qué puede salir mal y cómo prepararse",
+        blocks: [
+          { p: "**Daño por agua que no se ve.** Una fuga lenta detrás de la ducha o bajo el inodoro puede pudrir la estructura durante años sin que se note. Suele aparecer en la demolición. Reserve una parte del presupuesto y acuerde por escrito cómo se cotiza y se aprueba el trabajo adicional." },
+          { p: "**Desagües antiguos.** En una casa antigua, el desagüe bajo el baño puede ser el original. Si está dañado, cámbielo mientras el piso está abierto." },
+          { p: "**Materiales que llegan tarde.** Un azulejo sin existencias o un vidrio con la medida equivocada puede parar la obra. Confirme pedidos y fechas de entrega antes de la demolición." },
+        ],
+      },
+      {
+        id: "kitchen-and-bath",
+        heading: "Cocina y baño en un solo proyecto",
+        blocks: [
+          { p: "Un baño y la cocina pueden ir en el mismo proyecto, con la plomería y la electricidad planificadas juntas. Vea [remodelación de cocinas](/services/kitchen) o, si el proyecto llega a más partes de la casa, [remodelación de casas](/services/remodeling)." },
+        ],
+      },
+      {
+        id: "cost",
+        heading: "Cuánto cuesta remodelar un baño",
+        blocks: [
+          { p: "El costo depende del tamaño del baño, de si se mueven los sanitarios, de los azulejos, del mueble y del vidrio. Un baño principal con otra distribución suele costar más que un baño de visitas renovado sin mover nada. Le damos un precio después de ver el espacio. [Cuéntenos cómo es su baño](/contact), qué le molesta hoy y qué quiere en su lugar." },
+        ],
+      },
+    ],
+    faqHeading: "Preguntas sobre la remodelación de baños",
+    faqs: [
+      {
+        q: "¿Necesito un permiso para remodelar un baño en la Florida?",
+        a: "En la mayoría de los casos, sí. La ley de la Florida exige un permiso para modificar o reparar un edificio, salvo que el trabajo esté exento, y mover desagües, añadir circuitos o cambiar paredes son modificaciones. El departamento de construcción de su zona decide qué exige su trabajo.",
+      },
+      {
+        q: "¿Pueden cambiar mi bañera por una ducha amplia (walk-in shower)?",
+        a: "Sí. Muchas veces hay que mover el desagüe, el piso se rehace para que la ducha desagüe bien y la impermeabilización se hace nueva.",
+      },
+      {
+        q: "¿Cuánto tiempo estaré sin el baño?",
+        a: "Depende del tamaño del baño, de si se mueven los sanitarios y de lo que tarden en llegar los materiales. Elegir la grifería y los azulejos antes de la demolición acorta ese tiempo. Pida un calendario por escrito antes de empezar.",
+      },
+      {
+        q: "¿Puede tener mi casa una ducha sin escalón?",
+        a: "Normalmente sí, si se prevé en el diseño. El piso de la ducha tiene que quedar más bajo o con pendiente hacia el desagüe, y en una losa de concreto eso obliga a cortar y rehacer una parte.",
+      },
+      {
+        q: "¿Remodelan baños en condominios?",
+        a: "No. No hacemos proyectos en condominios.",
+      },
+      {
+        q: "¿Cómo compruebo su licencia?",
+        a: "Busque la licencia CGC1529180 en [myfloridalicense.com](https://www.myfloridalicense.com/portalsearches/VerifyLicensee), el sitio del Departamento de Regulación Comercial y Profesional de la Florida. Muestra el tipo de licencia y su estado.",
+      },
+    ],
+  },
+  remodeling: {
+    sections: [
+      {
+        id: "included",
+        heading: "Qué puede incluir la remodelación de toda la casa",
+        blocks: [
+          { p: "Remodelar toda la casa es hacer varios proyectos como si fueran uno. Según la casa y lo que usted quiera, el trabajo puede incluir:" },
+          {
+            ul: [
+              "**Cocina y baños.** Vea qué lleva cada uno en [remodelación de cocinas](/services/kitchen) y [remodelación de baños](/services/bathroom).",
+              "**Cambios de distribución:** quitar o mover paredes interiores, abrir la cocina a la sala o convertir dos cuartos pequeños en uno.",
+              "**Pisos** en toda la casa, para que los espacios combinen.",
+              "**Plomería y electricidad** renovadas mientras las paredes y los pisos están abiertos.",
+              "**Puertas interiores, molduras, clósets y muebles empotrados.**",
+              "**Drywall, cielos rasos y pintura.**",
+            ],
+          },
+          { p: "Antes de firmar, revise que el alcance por escrito diga, cuarto por cuarto, qué está incluido y qué no." },
+        ],
+      },
+      {
+        id: "all-at-once",
+        heading: "Toda la casa o cuarto por cuarto",
+        blocks: [
+          { p: "**Todo a la vez** cuesta más al principio. A cambio, la demolición, la protección y la limpieza se hacen una sola vez, la plomería y la electricidad se planifican para toda la casa y usted pasa por un solo período de obra." },
+          { p: "**Cuarto por cuarto** tiene sentido si el presupuesto llega por etapas, si no puede salir de la casa o si solo una parte necesita trabajo. Planifique primero el alcance completo, para que una etapa no deshaga lo que se construyó en la anterior." },
+          { p: "Pida el precio de las dos opciones antes de decidir." },
+        ],
+      },
+      {
+        id: "planning",
+        heading: "Cómo se planifica la remodelación de una casa",
+        blocks: [
+          { p: "**Estado actual.** La edad y el estado de la plomería y la electricidad, las señales de daño por agua y las paredes que cargan peso definen el alcance y el presupuesto. Se revisan antes del diseño." },
+          { p: "**Alcance y diseño.** La distribución, los acabados y los accesorios se deciden cuarto por cuarto y quedan por escrito. Cuanto más se decide antes de la obra, menos cambios hay después." },
+          { p: "**Planos y permisos.** Quitar una pared de carga puede requerir planos firmados por un arquitecto o un ingeniero. El departamento de construcción de su zona decide qué necesita su proyecto." },
+          { p: "**Obra en orden.** Demolición, plomería y electricidad dentro de las paredes, inspecciones, drywall, acabados cuarto por cuarto y, al final, las inspecciones finales." },
+        ],
+      },
+      {
+        id: "living-in",
+        heading: "Vivir en la casa durante la obra",
+        blocks: [
+          { p: "Algunos propietarios se mudan durante todo el proyecto. Otros se quedan, con el trabajo dividido para que siempre haya un baño que funcione y un lugar para cocinar. Quedarse suele alargar la obra, porque las cuadrillas trabajan alrededor de los cuartos en uso y la protección se monta más de una vez. Decídalo antes de fijar el calendario." },
+        ],
+      },
+      {
+        id: "permits",
+        heading: "Permisos y la regla del 50 por ciento por inundación",
+        blocks: [
+          { p: "La ley de la Florida exige un permiso para modificar o reparar un edificio, salvo que el trabajo esté exento, y remodelar toda una casa normalmente lleva varios permisos e inspecciones. En contratos de más de $2,500, la ley también pide un Notice of Commencement (aviso de inicio de obra), que se registra en la oficina del secretario del condado antes de empezar." },
+          { p: "Nosotros gestionamos los permisos y programamos las inspecciones como parte del trabajo. La plomería y la electricidad las hacen contratistas con licencia en esos oficios, como exige la ley de la Florida. Nuestra [guía de permisos de remodelación](/guides/remodeling-permits) explica las reglas e indica el departamento de construcción de cada zona." },
+          { p: "**Si su casa está en una zona de riesgo de inundación de FEMA,** hay una regla más que conviene conocer antes de fijar el alcance. Cuando las mejoras cuestan el 50 por ciento o más del valor de mercado del edificio, sin contar el terreno, se consideran una mejora sustancial y la casa tiene que cumplir los requisitos actuales para zonas inundables. Eso puede significar elevarla. Lo determina su comunidad, y algunas aplican un límite más bajo o suman los trabajos de varios años. Averigüe su zona de inundación antes de decidir una obra grande." },
+        ],
+      },
+      {
+        id: "problems",
+        heading: "Qué puede salir mal y cómo prepararse",
+        blocks: [
+          { p: "**Problemas que no se ven.** Al abrir paredes y pisos en una casa antigua pueden aparecer daños por agua, termitas o cableado antiguo. Reserve una parte del presupuesto y acuerde por escrito cómo se cotiza y se aprueba el trabajo adicional." },
+          { p: "**Cambios durante la obra.** Hasta un cambio pequeño puede obligar a rehacer algo terminado. Elija los acabados antes de la demolición." },
+          { p: "**Demasiadas decisiones a la vez.** Pida una lista de decisiones con fechas para azulejos, accesorios, gabinetes y pintura, para que la obra no se pare mientras usted elige." },
+        ],
+      },
+      {
+        id: "contractor",
+        heading: "Cómo elegir contratista para un proyecto de este tamaño",
+        blocks: [
+          { p: "**Licencia.** Tiene que estar activa en [myfloridalicense.com](https://www.myfloridalicense.com/portalsearches/VerifyLicensee), y la empresa de su contrato tiene que aparecer en ella, como titular o como nombre comercial (DBA). La nuestra es CGC1529180." },
+          { p: "**Seguro.** Pida los certificados de responsabilidad civil y de compensación laboral." },
+          { p: "**Comunicación.** Pregunte quién dirigirá la obra cada día y cada cuánto le informará." },
+        ],
+      },
+      {
+        id: "cost",
+        heading: "Cuánto cuesta remodelar toda la casa",
+        blocks: [
+          { p: "El costo depende del tamaño de la casa, de cuánto cambia, de lo que haya detrás de las paredes y de los acabados que elija. Le damos un precio después de recorrer la casa. [Cuéntenos qué cuartos quiere cambiar](/contact) y si piensa vivir allí durante la obra." },
+        ],
+      },
+    ],
+    faqHeading: "Preguntas sobre la remodelación de casas",
+    faqs: [
+      {
+        q: "¿Sale más barato remodelar toda la casa a la vez?",
+        a: "Puede ser. La demolición, la protección y la limpieza se hacen una sola vez, y la plomería y la electricidad se planifican juntas. El costo inicial es mayor, así que pida el precio de las dos opciones.",
+      },
+      {
+        q: "¿Puedo vivir en la casa mientras se remodela?",
+        a: "A veces. Hay que dividir el trabajo para que una parte de la casa se pueda usar, y eso suele alargar la obra. Si se remodelan la cocina y todos los baños, muchas veces es más sencillo mudarse.",
+      },
+      {
+        q: "¿Qué es la regla del 50 por ciento?",
+        a: "Se aplica a las casas en zonas de riesgo de inundación de FEMA. Si las mejoras cuestan el 50 por ciento o más del valor de mercado del edificio, la casa tiene que cumplir los requisitos actuales para zonas inundables, y eso puede significar elevarla. Lo determina su comunidad, que puede aplicar un límite más estricto.",
+      },
+      {
+        q: "¿Necesito un arquitecto?",
+        a: "Depende del trabajo. Quitar una pared de carga puede requerir planos firmados por un arquitecto o un ingeniero. El departamento de construcción de su zona decide qué necesita la solicitud del permiso.",
+      },
+      {
+        q: "¿Remodelan condominios?",
+        a: "No. No hacemos proyectos en condominios.",
       },
     ],
   },
@@ -118,7 +341,7 @@ export const serviceLongForm: Record<string, LongForm> = {
         heading: "Lo que decide usted",
         blocks: [
           { p: "**Ubicación.** Cerca de la cocina interior para llevar y traer la comida, y en un punto donde el humo no entre en la casa ni cruce el comedor." },
-          { p: "**Techo.** Una cocina abierta, bajo una pérgola o bajo un techo sólido. La sombra cambia cuánto la usará en verano y cuánto sol y lluvia reciben la encimera y los equipos." },
+          { p: "**Cubierta.** Una cocina abierta, bajo una pérgola o en una terraza que ya tiene techo. La sombra cambia cuánto la usará en verano y cuánto sol y lluvia reciben la encimera y los equipos." },
           { p: "**Materiales.** Afuera, las encimeras y los frentes reciben sol directo, lluvia fuerte y, cerca de la costa, aire salado. Pregunte qué mantenimiento necesita cada opción antes de elegir." },
           { p: "**Electrodomésticos.** Elíjalos pronto. Su tamaño fija las medidas de la encimera, y lo que consumen de electricidad y gas define las conexiones." },
         ],
@@ -173,7 +396,7 @@ export const serviceLongForm: Record<string, LongForm> = {
         id: "cost",
         heading: "Cuánto cuesta una cocina exterior",
         blocks: [
-          { p: "El costo depende del tamaño del espacio, de los equipos, de las estructuras y de cuánto trabajo bajo tierra necesita el terreno. [Envíenos su proyecto](/contact) con fotos del patio y una idea general de lo que quiere construir. Con eso basta para empezar." },
+          { p: "El costo depende del tamaño del espacio, de los equipos, de las estructuras y de cuánto trabajo bajo tierra necesita el terreno. [Cuéntenos su proyecto](/contact): el tamaño del patio y una idea general de lo que quiere construir." },
         ],
       },
     ],
@@ -219,13 +442,13 @@ export const permitsGuide: Guide = {
       heading: "Por qué importan los permisos",
       blocks: [
         { p: "La ley de la Florida prohíbe construir, modificar, reparar o demoler un edificio sin obtener antes un permiso, salvo que el trabajo esté exento (sección 553.79, Florida Statutes). Con el permiso, el departamento de construcción comprueba que la obra cumple el Código de Construcción de la Florida." },
-        { p: "**El 31 de diciembre de 2026 entra en vigor una edición nueva del código.** La edición vigente el día en que se presenta la solicitud rige la obra durante toda la vida del permiso (sección 553.73). Las solicitudes presentadas desde el 31 de diciembre de 2026 siguen la 9.ª edición (2026). Las anteriores siguen la 8.ª edición (2023)." },
+        { p: "**La fecha de la solicitud decide qué código se aplica.** La edición vigente ese día rige la obra durante toda la vida del permiso (sección 553.73). Las solicitudes presentadas desde el 31 de diciembre de 2026 siguen la 9.ª edición (2026). Las anteriores siguen la 8.ª edición (2023)." },
         { p: "Para usted, un permiso hace tres cosas prácticas:" },
         {
           ul: [
             "Un inspector ve el trabajo antes de que lo tapen el drywall, los azulejos o el estuco.",
             "La obra terminada queda en el registro público, y eso cuenta cuando vende, refinancia o presenta un reclamo al seguro.",
-            "Evita multas. West Palm Beach, por ejemplo, cobra cuatro veces la tarifa normal por legalizar un trabajo hecho sin permiso.",
+            "Evita multas. West Palm Beach, por ejemplo, cobra una multa de cuatro veces la tarifa normal del permiso por un trabajo hecho sin él.",
           ],
         },
       ],
@@ -239,7 +462,7 @@ export const permitsGuide: Guide = {
           ul: [
             "**Electricidad:** circuitos nuevos, mover tomas o luces, un panel nuevo.",
             "**Plomería:** mover un fregadero, inodoro, ducha o bañera, tuberías nuevas de agua o desagüe, un calentador de agua.",
-            "**Climatización y gas:** cambio de aire acondicionado, ductos nuevos, una estufa o una línea de gas.",
+            "**Climatización y gas:** cambio de aire acondicionado, ductos nuevos, una estufa de gas o una línea de gas.",
             "**Estructura:** quitar o cortar una pared o una viga, huecos nuevos, ampliaciones.",
             "**Puertas exteriores y ventanas:** West Palm Beach exige permiso para cambiarlas y Miami-Dade las incluye en su lista.",
             "**Estructuras exteriores:** Miami-Dade también incluye pérgolas, glorietas, cobertizos y cercas.",
@@ -278,6 +501,7 @@ export const permitsGuide: Guide = {
         { p: "Lo que conviene saber del formulario (sección 713.13):" },
         {
           ul: [
+            "Lo tiene que firmar usted, el propietario. Nadie puede firmarlo en su lugar.",
             "Se registra antes de empezar la obra y se coloca una copia en el lugar de trabajo.",
             "Vence un año después de registrarlo, salvo que el formulario indique otra fecha.",
             "Pierde su efecto si la obra no empieza en los 90 días siguientes al registro.",
@@ -310,7 +534,7 @@ export const permitsGuide: Guide = {
       id: "license",
       heading: "Cómo comprobar la licencia de un contratista",
       blocks: [
-        { p: "En la Florida, las licencias de contratista las da el Departamento de Regulación Comercial y Profesional (DBPR). Puede buscar cualquier licencia por nombre o número en [myfloridalicense.com](https://www.myfloridalicense.com/wl11.asp?mode=0). Dos términos ayudan a leer el resultado:" },
+        { p: "En la Florida, las licencias de contratista las da el Departamento de Regulación Comercial y Profesional (DBPR). Puede buscar cualquier licencia por nombre o número en [myfloridalicense.com](https://www.myfloridalicense.com/portalsearches/VerifyLicensee). Dos términos ayudan a leer el resultado:" },
         {
           ul: [
             "Un contratista **certificado (certified)** puede trabajar en cualquier ciudad o condado de la Florida. Uno **registrado (registered)** solo puede trabajar en las zonas donde se registró (sección 489.105).",
