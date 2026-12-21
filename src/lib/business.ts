@@ -33,7 +33,7 @@ export const BUSINESS = {
 
   areaServed: ["Miami-Dade County", "Broward County", "Palm Beach County", "North Miami Beach", "Miami", "Aventura"],
 
-  rating: { value: 4.7, count: 49, source: "Google" },
+  rating: { value: 4.6, count: 50, source: "Google" },
 
   social: {
     instagram: "https://www.instagram.com/florida_green_improvements/",
@@ -62,6 +62,8 @@ export type CategoryId = "indoor" | "outdoor";
 export type Service = {
   slug: string;
   name: string;
+  /** The <h1>, when it should say more than the nav label. Defaults to `name`. */
+  heading?: string;
   /** <title> — kept under 60 chars where possible. */
   title: string;
   /** meta description — 140-160 chars. NONE of these existed before. */
@@ -78,6 +80,8 @@ export type Service = {
    * inset plate below, at a size where it is genuinely sharp. See IMG-01.
    */
   hero: string;
+  /** Tailwind object-position for the hero, when the centre crop loses the subject on phones. */
+  heroPosition?: string;
   /** Inset plate + hover photograph. Defaults to /showcase/<slug>.webp. */
   showcase?: string;
   /**
@@ -136,12 +140,13 @@ export const SERVICES: Service[] = [
   {
     slug: "kitchen",
     name: "Kitchen",
-    title: "Kitchen Remodeling in North Miami Beach",
+    heading: "Kitchen Remodeling in South Florida",
+    title: "Kitchen Remodeling in South Florida",
     description:
-      "Full kitchen renovation managed end to end — permits, design, materials and build. Design consultation at no additional cost. Licensed contractor CGC1529180.",
+      "Full kitchen remodels from design and permits to final inspection, by a Florida certified general contractor. Miami to West Palm Beach.",
     summary: "Managed end to end, from permit to punch list.",
     intro:
-      "Our team manages every aspect of your kitchen renovation from start to finish. That includes obtaining permits, securing construction approval and organizing materials before work begins. We build a plan with you that fits your needs and your budget.",
+      "Florida Green Improvements remodels kitchens for homeowners from Miami to West Palm Beach. We take the project from design through permits to the final inspection. We are a Florida certified general contractor, license CGC1529180.",
     points: [
       {
         title: "Plan",
@@ -163,16 +168,17 @@ export const SERVICES: Service[] = [
   {
     slug: "bathroom",
     name: "Bathroom",
-    title: "Bathroom Renovation in Miami-Dade, Broward & Palm Beach",
+    heading: "Bathroom Remodeling in South Florida",
+    title: "Bathroom Remodeling in South Florida",
     description:
-      "Complete bathroom renovation — fixtures, layout, tiling and plumbing. Free consultation and financing available. Licensed general contractor CGC1529180.",
+      "Primary and full bathroom remodels from design and permits to final inspection, by a Florida certified general contractor. Miami to West Palm Beach.",
     summary: "Fixtures, layout, tiling and plumbing in one scope.",
     intro:
-      "If you are considering renovating your bathroom, it pays to plan carefully. From choosing the right fixtures and fittings to creating a functional layout, there is a lot to weigh. Whether you are updating an existing bathroom or starting from scratch, our team can help you design a space that fits how you actually use it.",
+      "Florida Green Improvements remodels bathrooms for homeowners from Miami to West Palm Beach, from a guest bathroom to a full primary bathroom. We take the project from design through permits to the final inspection. We are a Florida certified general contractor, license CGC1529180.",
     points: [
-      { title: "Layout", body: "A functional plan drawn around the room you have, not a template dropped into it." },
+      { title: "Layout", body: "A functional plan drawn around the room you have." },
       { title: "Fixtures & fittings", body: "Selection guided by budget and by what holds up to South Florida humidity." },
-      { title: "One trade list", body: "Tiling, plumbing and finishing coordinated under a single contract." },
+      { title: "All trades together", body: "Tiling, plumbing and finishing coordinated under a single contract." },
     ],
     hero: "/atmosphere/hero-bathroom.webp",
     category: "indoor",
@@ -184,19 +190,20 @@ export const SERVICES: Service[] = [
     // Home Improvement, which is also what a homeowner searches for. Slug and
     // legacy redirect are unchanged, so no ranking moves.
     name: "Home Improvement",
-    title: "Home Improvement & Interior Remodeling in Miami",
+    heading: "Home Remodeling in South Florida",
+    title: "Home Remodeling in South Florida",
     description:
-      "Full interior renovation — kitchens, bathrooms and living spaces — by a licensed Florida general contractor. Rated 4.7 from 49 Google reviews.",
+      "Home remodeling and whole house renovation from Miami to West Palm Beach, planned, permitted and built by a Florida certified general contractor.",
     summary: "Whole-home interior renovation under one contract.",
     intro:
-      "Our interior renovation work covers everything from remodeling kitchens and bathrooms to redesigning living spaces. The focus is craftsmanship and finish: interiors that work the way you live and hold their quality years after the job closes.",
+      "Florida Green Improvements remodels homes from Miami to West Palm Beach, from several rooms at once to the whole house. We plan the work, handle the permits and build it under one contract. We are a Florida certified general contractor, license CGC1529180.",
     points: [
       {
         title: "Kitchens and bathrooms",
-        body: "Renovating your kitchen and bathroom can significantly increase your home's value. Given how much time is spent in these rooms, improving their organization and efficiency pays back twice.",
+        body: "These rooms carry most of the plumbing and electrical work in a house. In a larger remodel, we plan them together with everything around them.",
       },
       { title: "Living spaces", body: "Reconfiguration, finishes and built-ins designed around the existing structure." },
-      { title: "One contractor", body: "A single licensed GC carrying the permit, the schedule and the responsibility." },
+      { title: "One contractor", body: "A single licensed GC carrying the permits, the schedule and the responsibility." },
     ],
     hero: "/atmosphere/hero-remodeling.webp",
     category: "indoor",
@@ -275,12 +282,13 @@ export const SERVICES: Service[] = [
      */
     slug: "outdoor-living",
     name: "Outdoor Living Renovation",
-    title: "Outdoor Kitchens, Pergolas & Outdoor Living | Miami",
+    heading: "Outdoor Kitchens in South Florida",
+    title: "Outdoor Kitchens & Pergolas in South Florida",
     description:
-      "Outdoor kitchens, pergolas, artificial turf and full outdoor living renovation for South Florida homes, built by a licensed general contractor. Free estimates, financing available.",
+      "Outdoor kitchens, summer kitchens and pergolas from Miami to West Palm Beach, built under one contract by a Florida certified general contractor.",
     summary: "Outdoor kitchens, pergolas, turf and full outdoor renovation.",
     intro:
-      "An outdoor kitchen, a pergola, the lawn and the ground between them are one project, not four. We design and build the whole outdoor living space under a single contract, so the paving, the structures, the services and the finishes are planned together and installed by one crew.",
+      "An outdoor kitchen, a pergola and the paving around them work better when they are planned as one project. Florida Green Improvements designs and builds outdoor living spaces for homes from Miami to West Palm Beach under a single contract. We are a Florida certified general contractor, license CGC1529180.",
     points: [
       {
         title: "Artificial turf",
@@ -292,7 +300,7 @@ export const SERVICES: Service[] = [
       },
       {
         title: "Pergolas",
-        body: "A shade structure sized and sited for the way you actually use the garden, permitted and built as part of the same job.",
+        body: "A shade structure sized and placed for the way you use the yard, permitted and built as part of the same job.",
       },
     ],
     /**
@@ -303,6 +311,7 @@ export const SERVICES: Service[] = [
      * has its own showcase plate rather than sharing About's.
      */
     hero: "/atmosphere/hero-outdoor-living.webp",
+    heroPosition: "object-right md:object-center",
     category: "outdoor",
   },
   /**

@@ -1,6 +1,7 @@
 import { BUSINESS, showcaseSrc, type Service } from "./business";
 import { getDictionary } from "./i18n";
 import { localePath, type Locale } from "./i18n/config";
+import type { Guide } from "./long-form/types";
 
 const SITE = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.floridagreenimprovements.com";
 
@@ -111,6 +112,24 @@ export function faqSchema(locale: Locale) {
       name: f.q,
       acceptedAnswer: { "@type": "Answer", text: f.a },
     })),
+  };
+}
+
+export function articleSchema(guide: Guide, path: string, locale: Locale) {
+  const url = `${SITE}${localePath(locale, path)}`;
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "@id": `${url}#article`,
+    headline: guide.heading,
+    description: guide.description,
+    inLanguage: locale === "es" ? "es-US" : "en-US",
+    datePublished: guide.published,
+    dateModified: guide.modified,
+    mainEntityOfPage: url,
+    image: `${SITE}/og.jpg`,
+    author: { "@type": "Organization", "@id": `${SITE}/#business`, name: BUSINESS.name, url: SITE },
+    publisher: { "@type": "Organization", "@id": `${SITE}/#business`, name: BUSINESS.name, url: SITE },
   };
 }
 

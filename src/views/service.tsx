@@ -10,6 +10,8 @@ import { QuotePopup } from "@/components/quote-popup";
 import { BUSINESS, SERVICES, showcaseSrc } from "@/lib/business";
 import { getDictionary } from "@/lib/i18n";
 import { alternatesFor, localePath, type Locale } from "@/lib/i18n/config";
+import { LongFormFaq, LongFormSection } from "@/components/long-form";
+import { getServiceLongForm } from "@/lib/long-form";
 import { ogImage } from "@/views/root-document";
 import { serviceSchema, breadcrumbSchema, JsonLd } from "@/lib/schema";
 
@@ -45,6 +47,7 @@ export function ServicePage({ locale, slug }: { locale: Locale; slug: string }) 
   const SERVICES_T = t.services;
   const service = find(locale, slug);
   if (!service) notFound();
+  const longForm = getServiceLongForm(locale, service.slug);
   const contactHref = localePath(locale, "/contact");
 
   /* Siblings in the same category first. Someone reading about pergolas is far
@@ -84,7 +87,7 @@ export function ServicePage({ locale, slug }: { locale: Locale; slug: string }) 
               priority
               sizes="100vw"
               quality={74}
-              className="object-cover opacity-[1] [filter:saturate(1.04)_contrast(1.03)]"
+              className={`object-cover ${service.heroPosition ?? ""} opacity-[1] [filter:saturate(1.04)_contrast(1.03)]`}
             />
             <div className="hero-wash-compact hero-wash-light" />
             <div className="absolute inset-0 bg-[radial-gradient(100%_75%_at_82%_18%,rgba(39,107,74,.13),transparent_66%)] mix-blend-multiply" />
@@ -101,8 +104,10 @@ export function ServicePage({ locale, slug }: { locale: Locale; slug: string }) 
                 </ol>
               </nav>
             
-            <h1 className="max-w-[16ch] text-[clamp(2.25rem,7vw,5.5rem)] text-ink">
-              {service.name}
+            <h1
+              className={`${service.heading ? "max-w-[22ch] text-[clamp(2rem,5.4vw,4.25rem)]" : "max-w-[16ch] text-[clamp(2.25rem,7vw,5.5rem)]"} text-ink`}
+            >
+              {service.heading ?? service.name}
             </h1>
           </div>
         </section>
@@ -166,6 +171,16 @@ export function ServicePage({ locale, slug }: { locale: Locale; slug: string }) 
             </div>
           </div>
         </section>
+
+        {/* ── LONG FORM ── only on the services that have it (src/lib/long-form) ── */}
+        {longForm ? (
+          <>
+            {longForm.sections.map((s) => (
+              <LongFormSection key={s.id} section={s} locale={locale} />
+            ))}
+            <LongFormFaq content={longForm} locale={locale} />
+          </>
+        ) : null}
 
         {/* ── CTA ────────────────────────────────────────────────── */}
         <section className="relative overflow-hidden border-t border-line/40">

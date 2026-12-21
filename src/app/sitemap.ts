@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { SERVICES } from "@/lib/business";
+import { PERMITS_GUIDE_PATH } from "@/lib/long-form";
 import { LOCALES, localePath } from "@/lib/i18n/config";
 
 const SITE = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.floridagreenimprovements.com";
@@ -20,6 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.8,
     })),
+    { path: PERMITS_GUIDE_PATH, changeFrequency: "monthly", priority: 0.7 },
   ];
   return LOCALES.flatMap((locale) =>
     pages.map(({ path, changeFrequency, priority }) => ({
